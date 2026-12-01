@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T22:46+00:00",
+  "generated_at": "2026-12-01T00:07+00:00",
   "username": "swed45",
   "engine_depth": 12,
   "time_classes_included": "all",
@@ -20,25 +20,25 @@
     "note": "Thresholds are conventions chosen for this report, not measured facts. Engine evals at this depth are approximate. 'Accuracy' here uses the lichess per-move formula averaged; it is NOT chess.com's CAPS number."
   },
   "overview": {
-    "games_on_disk": 6469,
-    "games_engine_analyzed": 1972,
+    "games_on_disk": 6539,
+    "games_engine_analyzed": 2169,
     "games_failed_parse": 0,
-    "games_too_short_skipped": 28,
+    "games_too_short_skipped": 31,
     "first_game": "2022-01-18",
-    "last_game": "2026-11-23",
+    "last_game": "2026-11-30",
     "analyzed_window": [
-      "2026-01-09",
-      "2026-11-23"
+      "2025-12-27",
+      "2026-11-30"
     ],
     "by_time_class": {
       "rapid": {
-        "games": 6454,
-        "wins": 3059,
-        "draws": 293,
-        "losses": 3102,
+        "games": 6524,
+        "wins": 3093,
+        "draws": 299,
+        "losses": 3132,
         "score_pct": 49.7,
         "rating_first": 1342,
-        "rating_last": 919,
+        "rating_last": 949,
         "rating_peak": 1457
       },
       "daily": {
@@ -64,150 +64,150 @@
     }
   },
   "chaos": {
-    "games": 1951,
+    "games": 2145,
     "tercile_cuts": [
       0.048,
       0.095
     ],
-    "score_high_chaos": 46.2,
-    "n_high": 650,
-    "score_low_chaos": 50.9,
-    "n_low": 650,
+    "score_high_chaos": 47.4,
+    "n_high": 715,
+    "score_low_chaos": 49.9,
+    "n_low": 715,
     "median_chaos_index": 0.07,
-    "me_sharp_moves": 4981,
-    "me_sharp_errors": 1196,
-    "me_sharp_error_rate": 24.0,
+    "me_sharp_moves": 5497,
+    "me_sharp_errors": 1326,
+    "me_sharp_error_rate": 24.1,
     "me_nonsharp_error_rate": 3.5,
-    "opp_sharp_moves": 4601,
-    "opp_sharp_errors": 1037,
-    "opp_sharp_error_rate": 22.5,
+    "opp_sharp_moves": 5064,
+    "opp_sharp_errors": 1155,
+    "opp_sharp_error_rate": 22.8,
     "opp_nonsharp_error_rate": 3.8,
     "chaos_dividend_per_game": -0.08,
-    "opposite_castling_games": 297,
-    "opposite_castling_score": 45.6,
-    "imbalanced_games": 393,
-    "imbalanced_score": 52.8,
-    "overall_score": 49.1,
-    "games_reached_lost_position": 1330,
-    "saved_from_lost_rate": 30.2,
-    "missed_punishes_total": 649,
-    "opp_blunders_total": 1929
+    "opposite_castling_games": 327,
+    "opposite_castling_score": 46.2,
+    "imbalanced_games": 439,
+    "imbalanced_score": 53.0,
+    "overall_score": 49.2,
+    "games_reached_lost_position": 1472,
+    "saved_from_lost_rate": 30.7,
+    "missed_punishes_total": 727,
+    "opp_blunders_total": 2151
   },
   "precision": {
-    "games_reached_winning_position": 1237,
-    "converted_rate": 69.7,
+    "games_reached_winning_position": 1363,
+    "converted_rate": 69.5,
     "thrown_to_loss_rate": 25.4,
     "my_blunders_per_game": 0.97,
-    "my_mistakes_per_game": 0.87,
-    "my_inaccuracies_per_game": 2.65,
-    "opp_blunders_per_game": 0.98,
-    "my_avg_accuracy": 84.7,
-    "opp_avg_accuracy": 85.3,
+    "my_mistakes_per_game": 0.88,
+    "my_inaccuracies_per_game": 2.68,
+    "opp_blunders_per_game": 0.99,
+    "my_avg_accuracy": 84.6,
+    "opp_avg_accuracy": 85.2,
     "phase": {
       "opening": {
-        "my_moves": 23402,
-        "my_errors": 712,
+        "my_moves": 25740,
+        "my_errors": 784,
         "my_error_rate": 3.0,
-        "opp_moves": 23416,
-        "opp_errors": 832,
+        "opp_moves": 25749,
+        "opp_errors": 919,
         "opp_error_rate": 3.6
       },
       "middlegame": {
-        "my_moves": 41882,
-        "my_errors": 2598,
-        "my_error_rate": 6.2,
-        "opp_moves": 41951,
-        "opp_errors": 2520,
-        "opp_error_rate": 6.0
+        "my_moves": 46103,
+        "my_errors": 2889,
+        "my_error_rate": 6.3,
+        "opp_moves": 46179,
+        "opp_errors": 2827,
+        "opp_error_rate": 6.1
       },
       "endgame": {
-        "my_moves": 8648,
-        "my_errors": 309,
+        "my_moves": 9643,
+        "my_errors": 349,
         "my_error_rate": 3.6,
-        "opp_moves": 8590,
-        "opp_errors": 288,
+        "opp_moves": 9587,
+        "opp_errors": 325,
         "opp_error_rate": 3.4
       }
     }
   },
   "clock": {
-    "timed_games": 1972,
-    "my_pressure_moves": 500,
-    "my_pressure_errors": 38,
-    "my_pressure_error_rate": 7.6,
+    "timed_games": 2168,
+    "my_pressure_moves": 570,
+    "my_pressure_errors": 43,
+    "my_pressure_error_rate": 7.5,
     "my_calm_error_rate": 4.9,
-    "my_calm_moves": 73432,
-    "avg_seconds_on_sharp_moves": 5.44,
-    "n_sharp_timed": 4981,
-    "avg_seconds_on_other_moves": 6.22,
-    "n_other_timed": 68951,
+    "my_calm_moves": 80881,
+    "avg_seconds_on_sharp_moves": 5.46,
+    "n_sharp_timed": 5496,
+    "avg_seconds_on_other_moves": 6.25,
+    "n_other_timed": 75955,
     "losses_on_time_all_games": 59,
-    "wins_on_time_all_games": 319,
-    "losses_all_games": 3112
+    "wins_on_time_all_games": 323,
+    "losses_all_games": 3142
   },
   "openings": [
     {
       "color": "white",
       "family": "Kings Pawn Opening",
-      "games": 1832,
+      "games": 1836,
       "score_pct": 54.4,
       "sample_ok": true,
-      "analyzed": 478,
+      "analyzed": 514,
       "opening_errors_per_game": 0.3
     },
     {
       "color": "black",
       "family": "Kings Pawn Opening",
-      "games": 1371,
+      "games": 1377,
       "score_pct": 49.7,
       "sample_ok": true,
-      "analyzed": 394,
+      "analyzed": 426,
       "opening_errors_per_game": 0.36
     },
     {
       "color": "black",
       "family": "Queens Pawn Opening",
-      "games": 506,
-      "score_pct": 41.6,
+      "games": 513,
+      "score_pct": 41.9,
       "sample_ok": true,
-      "analyzed": 145,
-      "opening_errors_per_game": 0.46
+      "analyzed": 167,
+      "opening_errors_per_game": 0.44
     },
     {
       "color": "white",
       "family": "Scandinavian Defense",
-      "games": 283,
-      "score_pct": 45.2,
+      "games": 284,
+      "score_pct": 45.1,
       "sample_ok": true,
-      "analyzed": 77,
+      "analyzed": 88,
       "opening_errors_per_game": 0.45
     },
     {
       "color": "black",
       "family": "Bishops Opening",
-      "games": 273,
-      "score_pct": 47.6,
+      "games": 275,
+      "score_pct": 48.0,
       "sample_ok": true,
-      "analyzed": 89,
-      "opening_errors_per_game": 0.39
+      "analyzed": 103,
+      "opening_errors_per_game": 0.41
     },
     {
       "color": "white",
       "family": "Sicilian Defense",
-      "games": 227,
+      "games": 231,
       "score_pct": 47.8,
       "sample_ok": true,
-      "analyzed": 65,
-      "opening_errors_per_game": 0.49
+      "analyzed": 76,
+      "opening_errors_per_game": 0.45
     },
     {
       "color": "white",
       "family": "Caro Kann Defense",
-      "games": 221,
-      "score_pct": 47.7,
+      "games": 224,
+      "score_pct": 48.0,
       "sample_ok": true,
-      "analyzed": 67,
-      "opening_errors_per_game": 0.24
+      "analyzed": 77,
+      "opening_errors_per_game": 0.26
     },
     {
       "color": "white",
@@ -215,17 +215,17 @@
       "games": 214,
       "score_pct": 50.2,
       "sample_ok": true,
-      "analyzed": 73,
-      "opening_errors_per_game": 0.3
+      "analyzed": 76,
+      "opening_errors_per_game": 0.29
     },
     {
       "color": "black",
       "family": "Vienna Game",
-      "games": 152,
-      "score_pct": 51.6,
+      "games": 155,
+      "score_pct": 51.9,
       "sample_ok": true,
-      "analyzed": 47,
-      "opening_errors_per_game": 0.43
+      "analyzed": 51,
+      "opening_errors_per_game": 0.39
     },
     {
       "color": "black",
@@ -233,17 +233,17 @@
       "games": 149,
       "score_pct": 48.3,
       "sample_ok": true,
-      "analyzed": 43,
+      "analyzed": 45,
       "opening_errors_per_game": 0.51
     },
     {
       "color": "black",
       "family": "Center Game",
-      "games": 104,
-      "score_pct": 50.5,
+      "games": 105,
+      "score_pct": 50.0,
       "sample_ok": true,
-      "analyzed": 16,
-      "opening_errors_per_game": 0.62
+      "analyzed": 18,
+      "opening_errors_per_game": 0.56
     },
     {
       "color": "white",
@@ -251,26 +251,35 @@
       "games": 102,
       "score_pct": 43.1,
       "sample_ok": true,
-      "analyzed": 34,
-      "opening_errors_per_game": 0.35
+      "analyzed": 35,
+      "opening_errors_per_game": 0.34
     },
     {
       "color": "black",
       "family": "Philidor Defense",
-      "games": 89,
-      "score_pct": 59.6,
+      "games": 98,
+      "score_pct": 57.7,
       "sample_ok": true,
-      "analyzed": 81,
+      "analyzed": 90,
+      "opening_errors_per_game": 0.28
+    },
+    {
+      "color": "white",
+      "family": "Ruy Lopez Opening",
+      "games": 85,
+      "score_pct": 45.3,
+      "sample_ok": true,
+      "analyzed": 78,
       "opening_errors_per_game": 0.27
     },
     {
       "color": "black",
       "family": "English Opening",
-      "games": 79,
-      "score_pct": 48.1,
+      "games": 80,
+      "score_pct": 48.8,
       "sample_ok": true,
-      "analyzed": 31,
-      "opening_errors_per_game": 0.48
+      "analyzed": 33,
+      "opening_errors_per_game": 0.45
     },
     {
       "color": "black",
@@ -278,26 +287,17 @@
       "games": 73,
       "score_pct": 42.5,
       "sample_ok": true,
-      "analyzed": 17,
-      "opening_errors_per_game": 0.53
-    },
-    {
-      "color": "white",
-      "family": "Ruy Lopez Opening",
-      "games": 70,
-      "score_pct": 42.1,
-      "sample_ok": true,
-      "analyzed": 63,
-      "opening_errors_per_game": 0.27
+      "analyzed": 21,
+      "opening_errors_per_game": 0.81
     },
     {
       "color": "white",
       "family": "Nimzowitsch Defense",
-      "games": 62,
-      "score_pct": 53.2,
+      "games": 63,
+      "score_pct": 54.0,
       "sample_ok": true,
-      "analyzed": 14,
-      "opening_errors_per_game": 0.5
+      "analyzed": 16,
+      "opening_errors_per_game": 0.44
     },
     {
       "color": "white",
@@ -309,22 +309,22 @@
       "opening_errors_per_game": 0.15
     },
     {
+      "color": "black",
+      "family": "Kings Gambit",
+      "games": 50,
+      "score_pct": 35.0,
+      "sample_ok": true,
+      "analyzed": 22,
+      "opening_errors_per_game": 0.5
+    },
+    {
       "color": "white",
       "family": "Owens Defense",
       "games": 49,
       "score_pct": 51.0,
       "sample_ok": true,
-      "analyzed": 15,
-      "opening_errors_per_game": 0.4
-    },
-    {
-      "color": "black",
-      "family": "Kings Gambit",
-      "games": 49,
-      "score_pct": 35.7,
-      "sample_ok": true,
-      "analyzed": 20,
-      "opening_errors_per_game": 0.5
+      "analyzed": 16,
+      "opening_errors_per_game": 0.38
     },
     {
       "color": "black",
@@ -345,6 +345,15 @@
       "opening_errors_per_game": 0.09
     },
     {
+      "color": "white",
+      "family": "Philidor Defense",
+      "games": 34,
+      "score_pct": 50.0,
+      "sample_ok": true,
+      "analyzed": 31,
+      "opening_errors_per_game": 0.26
+    },
+    {
       "color": "black",
       "family": "Nimzowitsch Larsen Attack",
       "games": 31,
@@ -352,15 +361,6 @@
       "sample_ok": true,
       "analyzed": 15,
       "opening_errors_per_game": 0.6
-    },
-    {
-      "color": "white",
-      "family": "Philidor Defense",
-      "games": 29,
-      "score_pct": 50.0,
-      "sample_ok": true,
-      "analyzed": 26,
-      "opening_errors_per_game": 0.27
     },
     {
       "color": "black",
@@ -373,21 +373,21 @@
     },
     {
       "color": "black",
+      "family": "Queens Gambit",
+      "games": 28,
+      "score_pct": 42.9,
+      "sample_ok": true,
+      "analyzed": 3,
+      "opening_errors_per_game": 0.33
+    },
+    {
+      "color": "black",
       "family": "Pirc Defense",
       "games": 28,
       "score_pct": 64.3,
       "sample_ok": true,
-      "analyzed": 13,
-      "opening_errors_per_game": 0.38
-    },
-    {
-      "color": "black",
-      "family": "Queens Gambit",
-      "games": 26,
-      "score_pct": 44.2,
-      "sample_ok": true,
-      "analyzed": 1,
-      "opening_errors_per_game": 0.0
+      "analyzed": 14,
+      "opening_errors_per_game": 0.57
     },
     {
       "color": "black",
@@ -413,8 +413,8 @@
       "games": 22,
       "score_pct": 61.4,
       "sample_ok": true,
-      "analyzed": 5,
-      "opening_errors_per_game": 0.2
+      "analyzed": 6,
+      "opening_errors_per_game": 0.33
     },
     {
       "color": "black",
@@ -426,6 +426,15 @@
       "opening_errors_per_game": 0.67
     },
     {
+      "color": "white",
+      "family": "Ponziani Opening",
+      "games": 13,
+      "score_pct": 34.6,
+      "sample_ok": true,
+      "analyzed": 13,
+      "opening_errors_per_game": 0.62
+    },
+    {
       "color": "black",
       "family": "Birds Opening",
       "games": 12,
@@ -433,15 +442,6 @@
       "sample_ok": true,
       "analyzed": 5,
       "opening_errors_per_game": 0.0
-    },
-    {
-      "color": "white",
-      "family": "Ponziani Opening",
-      "games": 12,
-      "score_pct": 37.5,
-      "sample_ok": true,
-      "analyzed": 12,
-      "opening_errors_per_game": 0.67
     },
     {
       "color": "black",
@@ -499,6 +499,15 @@
     },
     {
       "color": "black",
+      "family": "Saragossa Opening",
+      "games": 9,
+      "score_pct": 44.4,
+      "sample_ok": false,
+      "analyzed": 3,
+      "opening_errors_per_game": 0.67
+    },
+    {
+      "color": "black",
       "family": "Van Geet Opening",
       "games": 8,
       "score_pct": 37.5,
@@ -517,15 +526,6 @@
     },
     {
       "color": "black",
-      "family": "Saragossa Opening",
-      "games": 8,
-      "score_pct": 50.0,
-      "sample_ok": false,
-      "analyzed": 2,
-      "opening_errors_per_game": 1.0
-    },
-    {
-      "color": "black",
       "family": "Polish Opening",
       "games": 7,
       "score_pct": 50.0,
@@ -536,20 +536,20 @@
     {
       "color": "black",
       "family": "Caro Kann Defense",
-      "games": 6,
-      "score_pct": 66.7,
+      "games": 7,
+      "score_pct": 71.4,
       "sample_ok": false,
-      "analyzed": 2,
-      "opening_errors_per_game": 0.0
+      "analyzed": 3,
+      "opening_errors_per_game": 0.33
     },
     {
       "color": "black",
       "family": "Undefined",
-      "games": 6,
-      "score_pct": 50.0,
+      "games": 7,
+      "score_pct": 57.1,
       "sample_ok": false,
-      "analyzed": 2,
-      "opening_errors_per_game": 0.5
+      "analyzed": 3,
+      "opening_errors_per_game": 0.33
     },
     {
       "color": "white",
@@ -667,6 +667,15 @@
       "sample_ok": false,
       "analyzed": 1,
       "opening_errors_per_game": 1.0
+    },
+    {
+      "color": "white",
+      "family": "Italian Game",
+      "games": 2,
+      "score_pct": 50.0,
+      "sample_ok": false,
+      "analyzed": 2,
+      "opening_errors_per_game": 0.0
     },
     {
       "color": "white",
@@ -823,15 +832,6 @@
     },
     {
       "color": "white",
-      "family": "Italian Game",
-      "games": 1,
-      "score_pct": 0.0,
-      "sample_ok": false,
-      "analyzed": 1,
-      "opening_errors_per_game": 0.0
-    },
-    {
-      "color": "white",
       "family": "Sicilian Defense...3.Bc4 Nf6",
       "games": 1,
       "score_pct": 0.0,
@@ -841,20 +841,20 @@
     }
   ],
   "tilt": {
-    "score_after_loss": 49.8,
-    "n_after_loss": 1264,
-    "score_after_win": 50.6,
-    "n_after_win": 1494,
-    "score_after_draw": 53.1,
-    "n_after_draw": 129
+    "score_after_loss": 49.9,
+    "n_after_loss": 1284,
+    "score_after_win": 50.7,
+    "n_after_win": 1518,
+    "score_after_draw": 52.3,
+    "n_after_draw": 133
   },
   "puzzles": {
-    "total": 3619,
-    "sharp": 1196,
+    "total": 4022,
+    "sharp": 1326,
     "by_phase": {
-      "opening": 712,
-      "middlegame": 2598,
-      "endgame": 309
+      "opening": 784,
+      "middlegame": 2889,
+      "endgame": 349
     }
   }
 }
