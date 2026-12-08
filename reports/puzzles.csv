@@ -1,4 +1,138 @@
 date,time_class,opening,move_no,side,phase,sharp,loss,played,best,fen,game
+2026-12-07,rapid,Queens Pawn Opening Accelerated London System,14,black,middlegame,True,25.5,b6,Be8,r2q1rk1/pppbbp2/4p1p1/n2pN1Pp/P2P1B1P/2PBP3/1PQ2P2/R3K2R b KQ - 2 14,https://www.chess.com/game/live/188926272116
+2026-12-07,rapid,Queens Pawn Opening Accelerated London System,17,black,middlegame,False,31.0,c5,Be8,r2q1rk1/p1pbbp2/1p2p1p1/1P1pB1Pp/P2P3P/2PBP3/2Q2P2/R3K2R b KQ - 0 17,https://www.chess.com/game/live/188926272116
+2026-12-07,rapid,Queens Pawn Opening Accelerated London System,19,black,middlegame,False,27.0,Rc8,Bd6,r2q1rk1/p3bp2/1pb1p1p1/3pB1Pp/P1PP3P/3BP3/2Q2P2/R3K2R b KQ - 0 19,https://www.chess.com/game/live/188926272116
+2026-12-07,rapid,Queens Pawn Opening Accelerated London System,20,black,middlegame,False,24.8,f6,Bd6,2rq1rk1/p3bp2/1pb1p1p1/P2pB1Pp/2PP3P/3BP3/2Q2P2/R3K2R b KQ - 0 20,https://www.chess.com/game/live/188926272116
+2026-12-07,rapid,Queens Pawn Opening Accelerated London System,26,black,middlegame,True,50.9,Rc7,Qxf2+,2r2r1k/p7/1pb1p1Q1/P2pP2B/2P4q/4P3/5P2/R3K1R1 b Q - 1 26,https://www.chess.com/game/live/188926272116
+2026-12-07,rapid,Caro Kann Defense,28,white,middlegame,False,36.7,Ra5,Rexe6,r7/p3rk2/R3bp1p/1B4p1/1P3b2/5N1P/5PP1/4R1K1 w - - 4 28,https://www.chess.com/game/live/188925654654
+2026-12-07,rapid,Caro Kann Defense,33,white,middlegame,False,22.1,Nd4,Red1,2r5/p3rk2/1bB1bp1p/1P4p1/8/3R1N1P/5PP1/4R1K1 w - - 3 33,https://www.chess.com/game/live/188925654654
+2026-12-07,rapid,Caro Kann Defense,46,white,middlegame,False,34.5,Kg3,Bc4,8/p7/1b1r3p/1P1Bk1p1/6P1/3R3P/5P1K/8 w - - 1 46,https://www.chess.com/game/live/188925654654
+2026-12-07,rapid,Philidor Defense,23,black,middlegame,True,78.2,Ra7,g6,r4rk1/5pp1/1n1q1b1p/2pP4/p1P5/3Q4/PPB2PPP/1R3RK1 b - - 1 23,https://www.chess.com/game/live/188925425136
+2026-12-07,rapid,Ruy Lopez Opening Old Steinitz Defense,19,white,middlegame,False,33.1,Nxd5,exd5,1r3rk1/4bpp1/2q1b2p/2pnp3/4P2N/2NP1Q1P/3B1PP1/R4RK1 w - - 0 19,https://www.chess.com/game/live/188925098846
+2026-12-07,rapid,Ruy Lopez Opening Berlin Defense,31,white,middlegame,False,70.8,Qxf7+,Nxf7,4r1k1/1r3p2/1p1p2p1/pP4Np/2P1PQ2/3q4/6P1/R4R1K w - - 0 31,https://www.chess.com/game/live/188924572714
+2026-12-07,rapid,Ruy Lopez Opening Berlin Defense,64,white,middlegame,True,47.5,Rh3,Rf1,8/8/7R/5R2/k2q4/6p1/6P1/7K w - - 6 64,https://www.chess.com/game/live/188924572714
+2026-12-06,rapid,Philidor Defense,13,black,middlegame,False,21.6,exd4,a3,r2qkb1r/p2n1pp1/5n1p/4p3/p2P4/3P1N2/PP3PPP/R1BQ1RK1 b kq - 0 13,https://www.chess.com/game/live/188901804552
+2026-12-06,rapid,Philidor Defense,16,black,middlegame,False,30.5,Bf6,N7b6,r2qk2r/p2nbpp1/7p/3n4/p2N4/3P1Q2/PP3PPP/R1B2RK1 b kq - 2 16,https://www.chess.com/game/live/188901804552
+2026-12-06,rapid,Philidor Defense,19,black,middlegame,True,36.1,Ne5,a5,r4rk1/p1qn1pp1/5b1p/3Q4/pN6/3P4/PP3PPP/R1B2RK1 b - - 4 19,https://www.chess.com/game/live/188901804552
+2026-12-06,rapid,Philidor Defense,21,black,middlegame,True,28.2,g5,Nf3+,3r1rk1/p1q2pp1/5b1p/1Q2n3/pN3B2/3P4/PP3PPP/R4RK1 b - - 8 21,https://www.chess.com/game/live/188901804552
+2026-12-06,rapid,Philidor Defense,22,black,middlegame,False,22.4,h5,Qb6,3r1rk1/p1q2p2/5b1p/1Q2n1p1/pN6/3P2B1/PP3PPP/R4RK1 b - - 1 22,https://www.chess.com/game/live/188901804552
+2026-12-06,rapid,Philidor Defense,27,black,middlegame,False,43.9,f5,Qxc2,3rr3/p1q2pbk/8/4n1p1/1N5p/3P3P/PPQ2PPB/R4RK1 b - - 4 27,https://www.chess.com/game/live/188901804552
+2026-12-06,rapid,Ruy Lopez Opening Old Steinitz Defense,20,white,middlegame,False,32.8,Be3,Be5,r4rk1/pbp2pp1/3b3p/1P6/P2B1q2/3P1N1P/2P1QPP1/1R3RK1 w - - 5 20,https://www.chess.com/game/live/188899054660
+2026-12-06,rapid,Queens Pawn Opening,33,black,middlegame,False,28.0,Bxg6,Bd8,r4k2/2b2b2/p1p2BBp/1p2P1pP/3P1p2/2P5/PP5K/6R1 b - - 1 33,https://www.chess.com/game/live/188897852054
+2026-12-06,rapid,Queens Pawn Opening,36,black,middlegame,False,28.7,b4,Bd8,r5k1/2b3P1/2p2B1p/pp2P1p1/3P1p2/P1P5/1P5K/6R1 b - - 0 36,https://www.chess.com/game/live/188897852054
+2026-12-06,rapid,Queens Pawn Opening,44,black,middlegame,True,32.9,Bf4,Ra8,1r4k1/2b1P1P1/2R2B1p/8/1P1P4/5pp1/1P6/6K1 b - - 0 44,https://www.chess.com/game/live/188897852054
+2026-12-06,rapid,Philidor Defense,16,black,middlegame,False,25.3,Nbd7,b4,rn1q1rk1/4bpp1/2pp1nbp/1p6/p2NP1PB/P1NQ1P1P/BPP5/2KR3R b - - 0 16,https://www.chess.com/game/live/188896042782
+2026-12-06,rapid,Ruy Lopez Opening Morphy Defense Exchange Variation,14,white,middlegame,True,46.6,g3,Nxh2,2kr3r/1pp2ppp/p1p1bn2/6B1/3P4/2P2N2/PP3PPb/RN2RK2 w - - 0 14,https://www.chess.com/game/live/188895396346
+2026-12-06,rapid,Ruy Lopez Opening Morphy Defense Exchange Variation,34,white,middlegame,True,81.0,Raf1,Kxf4,2k5/1pp2r2/p7/2P2NK1/PPP2r2/7p/8/R6R w - - 5 34,https://www.chess.com/game/live/188895396346
+2026-12-06,rapid,Ruy Lopez Opening Morphy Defense Exchange Variation,43,white,middlegame,False,42.1,Rxh8,Rf1,7r/k1p5/1pP4R/pP2KN2/P7/8/8/3R4 w - - 6 43,https://www.chess.com/game/live/188895396346
+2026-12-06,rapid,Philidor Defense,4,black,opening,False,21.3,Nxe4,c5,rnbqkb1r/ppp2ppp/3p1n2/4p3/4P3/2P2N2/PP1PBPPP/RNBQK2R b KQkq - 2 4,https://www.chess.com/game/live/188894128644
+2026-12-06,rapid,Philidor Defense,17,black,middlegame,False,41.6,Bd6,Kf8,rn1q2r1/pp2k2p/2p2p2/5p2/3P4/b1P4Q/P3BPPP/3R1RK1 b - - 3 17,https://www.chess.com/game/live/188894128644
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,19,black,middlegame,True,21.2,Bg5,Rd8,r5k1/1p2bppp/4b3/p1p1P3/2P1R3/1P2P3/PB4PP/3B2K1 b - - 0 19,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,23,black,middlegame,False,40.6,Rb8,Bxe3+,3r2k1/1p3p1p/4b1pb/p1p1P2P/2PR2P1/1P2P3/PB6/3B2K1 b - - 2 23,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,30,black,middlegame,False,24.7,Bf5,Be6,1r4k1/5p2/1p1R4/p1p1P3/2P2bb1/1P3B2/PB4K1/8 b - - 3 30,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,35,black,middlegame,True,30.7,Bh6,Bxg4,1r6/4kp2/1p2b3/p1p1P3/2P2bR1/1P3B2/PB3K2/8 b - - 13 35,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,38,black,middlegame,True,22.9,Ke8,Kd7,1r3b2/4kp2/4b3/ppp1P1B1/2P4R/1P3B2/P4K2/8 b - - 1 38,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,44,black,middlegame,False,48.7,Ke8,Kc6,5b2/3k1p2/8/p3r1B1/2P5/3R4/P4K2/8 b - - 1 44,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Nimzowitsch Larsen Attack Modern Variation,65,black,endgame,False,38.9,f2+,Kd4,8/8/8/8/8/p3kp2/P7/4K3 b - - 5 65,https://www.chess.com/game/live/188887199308
+2026-12-06,rapid,Philidor Defense,21,white,middlegame,True,28.0,Nc3,Nc7,rn6/4bkp1/p3bn1p/qN6/4pB2/P6P/1PP1QPP1/1R3RK1 w - - 0 21,https://www.chess.com/game/live/188885947180
+2026-12-06,rapid,Philidor Defense,22,white,middlegame,False,46.2,b4,Nxe4,rn6/4bkp1/p3bn1p/2q5/4pB2/P1N4P/1PP1QPP1/1R3RK1 w - - 2 22,https://www.chess.com/game/live/188885947180
+2026-12-06,rapid,Philidor Defense,30,white,middlegame,False,21.8,Rf1,g4,rn6/8/4bk1p/5qp1/1P6/4Q2P/5PP1/1R2R1K1 w - - 2 30,https://www.chess.com/game/live/188885947180
+2026-12-06,rapid,Philidor Defense,42,white,middlegame,True,29.7,Kh2,Rf1,1R6/Q2nk3/4b3/8/8/7P/5RP1/3q2K1 w - - 1 42,https://www.chess.com/game/live/188885947180
+2026-12-06,rapid,Alekhines Defense Normal Variation,25,white,middlegame,False,63.6,Qb8,Ra7,Q1bq2k1/2p1bp1p/R3p1p1/1p1pP3/1P1P3P/2P2NP1/5P2/6K1 w - - 5 25,https://www.chess.com/game/live/188885102102
+2026-12-06,rapid,Queens Pawn Opening Zukertort Variation,22,black,middlegame,False,27.0,Ne5,Bf7,r6k/ppp1r1p1/q1n1bpBp/2Q5/8/P1P1PN1P/5PP1/1R1R2K1 b - - 2 22,https://www.chess.com/game/live/188878783668
+2026-12-06,rapid,Queens Pawn Opening Zukertort Variation,32,black,middlegame,True,43.1,g6,Qf5,3R4/pp3rpk/7p/8/4Q3/P1P1P2P/5qPK/8 b - - 5 32,https://www.chess.com/game/live/188878783668
+2026-12-06,rapid,Queens Pawn Opening Zukertort Variation,33,black,middlegame,True,37.5,h5,Qf6,3R4/pp3r1k/6pp/4Q3/8/P1P1P2P/5qPK/8 b - - 1 33,https://www.chess.com/game/live/188878783668
+2026-12-06,rapid,Philidor Defense,18,black,middlegame,False,29.3,Qg6,Qf6,2kr1b1r/pp1n2p1/2p4p/3p1q2/1P3BP1/2N2Q2/P1P1RP1P/R5K1 b - - 0 18,https://www.chess.com/game/live/188843654506
+2026-12-06,rapid,Philidor Defense,22,black,middlegame,False,43.6,g5,Nb6,2kr1r2/pp1n2p1/2pq3p/3p4/1P4P1/P1N3Q1/2P1RPKP/R7 b - - 2 22,https://www.chess.com/game/live/188843654506
+2026-12-06,rapid,Philidor Defense,37,black,endgame,False,61.7,c4,cxb4,8/p3k3/1p6/2p3K1/1P1p4/P5P1/2P5/8 b - - 0 37,https://www.chess.com/game/live/188843654506
+2026-12-06,rapid,Ruy Lopez Opening Morphy Defense Exchange Lutikov Variation,17,white,middlegame,False,37.7,g3,Be3,4rrk1/2p2ppp/p1Pp4/8/PPP3nb/8/5PPP/RNB1RK2 w - - 1 17,https://www.chess.com/game/live/188843232644
+2026-12-06,rapid,Ruy Lopez Opening Berlin Defense,6,white,opening,False,31.9,Nxe5,O-O,r1bqk2r/ppp2ppp/2p2n2/2b1p3/4P3/3P1N2/PPP2PPP/RNBQK2R w KQkq - 0 6,https://www.chess.com/game/live/188842264510
+2026-12-06,rapid,Ruy Lopez Opening Berlin Defense,9,white,opening,True,56.3,g3,Qxg4,r3k2r/ppp2ppp/2p5/2b5/4P1bq/3P3P/PPP2PP1/RNBQK2R w KQkq - 0 9,https://www.chess.com/game/live/188842264510
+2026-12-06,rapid,Ruy Lopez Opening Berlin Defense,23,white,middlegame,True,62.1,Rb4,dxc4,4rrk1/p1p3pp/8/q5B1/2pbN1QP/PR1P4/2P5/2K4R w - - 0 23,https://www.chess.com/game/live/188842264510
+2026-12-05,rapid,Philidor Defense,14,black,middlegame,True,52.1,b5,Qxd4,rn2k1nr/1p2bpp1/2pp1q1p/p7/2BNPB2/2N3P1/PPP1QP1P/2K4R b kq - 1 14,https://www.chess.com/game/live/188827119604
+2026-12-05,rapid,Philidor Defense,15,black,middlegame,True,56.3,c5,Qxd4,rn2k1nr/4bpp1/2pp1q1p/pp6/3NPB2/2NB2P1/PPP1QP1P/2K4R b kq - 1 15,https://www.chess.com/game/live/188827119604
+2026-12-05,rapid,Caro Kann Defense Advance Botvinnik Carls Defense,47,white,middlegame,False,29.5,Rc8,Be3,R7/5kp1/5b1p/P1B4P/6P1/5PK1/8/2r5 w - - 3 47,https://www.chess.com/game/live/188825459318
+2026-12-05,rapid,Caro Kann Defense Advance Botvinnik Carls Defense,54,white,middlegame,False,33.9,Rg6,Bf4,2k5/b5R1/r2B3p/7P/6P1/5PK1/8/8 w - - 1 54,https://www.chess.com/game/live/188825459318
+2026-12-05,rapid,Queens Pawn Opening,10,black,opening,False,22.6,e5,f5,rnb1k1nr/1pp3pp/p2bpp1q/8/2BP1P2/4P3/PP1BN1PP/RN2QRK1 b kq - 0 10,https://www.chess.com/game/live/188824946280
+2026-12-05,rapid,Scandinavian Defense,7,white,opening,True,48.0,Nxe5,Qxe5,r2qkbnr/1pp1pppp/p7/4n3/3p2b1/3B1N2/PPPPQPPP/RNB2RK1 w kq - 0 7,https://www.chess.com/game/live/188823250778
+2026-12-05,rapid,Scandinavian Defense,16,white,middlegame,True,22.1,Re1,d3,2kr1b1r/1pp4p/p4n2/4p1p1/3p2P1/5P2/PPPP2P1/RNBR2K1 w - - 0 16,https://www.chess.com/game/live/188823250778
+2026-12-05,rapid,Scandinavian Defense,25,white,middlegame,False,47.8,c3,Bxf4,2k1r2r/1pp5/p2b3p/4p1p1/1PNp1nP1/P2P1P2/2PBR1P1/2R3K1 w - - 5 25,https://www.chess.com/game/live/188823250778
+2026-12-05,rapid,Ruy Lopez Opening Berlin Defense,20,white,middlegame,False,32.2,dxc5,Nf3,4r1k1/ppp2pp1/7p/2pqN3/3P4/2P3P1/PP3P1P/R2Q2K1 w - - 0 20,https://www.chess.com/game/live/188822690744
+2026-12-05,rapid,Ruy Lopez Opening Berlin Defense,33,white,endgame,False,29.5,Ra5,Ra4,r7/P1k2pp1/R6p/2p5/2P4P/6P1/5P2/6K1 w - - 2 33,https://www.chess.com/game/live/188822690744
+2026-12-05,rapid,Ruy Lopez Opening Berlin Defense,41,white,endgame,False,34.9,f4,Kg2,8/8/2k3pp/8/7P/6P1/5P2/6K1 w - - 0 41,https://www.chess.com/game/live/188822690744
+2026-12-05,rapid,Ruy Lopez Opening Berlin Defense,42,white,endgame,False,31.2,Kf2,g4,8/8/3k2pp/8/5P1P/6P1/8/6K1 w - - 1 42,https://www.chess.com/game/live/188822690744
+2026-12-05,rapid,Ruy Lopez Opening Berlin Defense,46,white,endgame,True,45.9,Kg3,Ke3,8/8/6p1/5kPp/5P1P/5K2/8/8 w - - 1 46,https://www.chess.com/game/live/188822690744
+2026-12-05,rapid,Ruy Lopez Opening Berlin Defense,51,white,endgame,True,66.7,Ke4,f5,8/8/6p1/4K1Pp/5Pk1/8/8/8 w - - 2 51,https://www.chess.com/game/live/188822690744
+2026-12-05,rapid,Philidor Defense,4,black,opening,False,32.3,h6,d5,rnbqkb1r/ppp2ppp/3p1n2/4p1N1/2B1P3/8/PPPP1PPP/RNBQK2R b KQkq - 1 4,https://www.chess.com/game/live/188821719580
+2026-12-05,rapid,Philidor Defense,32,black,middlegame,True,52.1,Nf4,Nc3,1kr5/1p4p1/pP1p4/3np1p1/8/5P2/5P1P/1R1R3K b - - 1 32,https://www.chess.com/game/live/188821719580
+2026-12-05,rapid,Queens Pawn Opening,18,black,middlegame,False,24.8,f5,Bb7,r1bq1rk1/2p1bp2/p1n1p1pp/1p2P3/3P2PP/2PB1N2/PPQ5/2KR3R b - - 0 18,https://www.chess.com/game/live/188801387824
+2026-12-05,rapid,Ruy Lopez Opening Old Steinitz Defense,32,white,endgame,True,28.7,Kg2,Rxf5,8/7p/p7/2p2p2/1kPr4/1P1P1R1P/5P2/6K1 w - - 0 32,https://www.chess.com/game/live/188800648208
+2026-12-05,rapid,Ruy Lopez Opening Old Steinitz Defense,36,white,endgame,False,32.0,Rxc4,Rh5,8/7p/p7/2R5/2r5/1k3P1P/6K1/8 w - - 0 36,https://www.chess.com/game/live/188800648208
+2026-12-05,rapid,Philidor Defense,14,black,middlegame,False,28.4,Nc6,d5,rn3rk1/p1pqbpp1/1p1p1n1p/8/8/1Q1B4/PPPN1PPP/R1B1R1K1 b - - 3 14,https://www.chess.com/game/live/188799322664
+2026-12-05,rapid,Philidor Defense,68,black,endgame,False,36.0,Rf7,Rh6,7R/4k2P/5r2/5pn1/6p1/6K1/8/8 b - - 0 68,https://www.chess.com/game/live/188799322664
+2026-12-05,rapid,Queens Pawn Opening Horwitz Defense,14,black,middlegame,False,72.3,Rb8,axb5,r3kb1r/2pbqppp/p2p1n2/PN1PnP2/1Q2PB2/8/1P4PP/R3KBNR b KQkq - 0 14,https://www.chess.com/game/live/188798461214
+2026-12-05,rapid,Philidor Defense,33,white,middlegame,False,38.7,Rf8,Qxd6+,4R3/4Qpp1/3p2kp/1p2p3/4P3/7P/1q3PP1/6K1 w - - 8 33,https://www.chess.com/game/live/188761238766
+2026-12-05,rapid,Philidor Defense,35,white,middlegame,False,77.9,Qxf7+,Qxd6+,5R2/4Qpp1/3p2kp/1p2p3/4P3/7P/q4PPK/8 w - - 12 35,https://www.chess.com/game/live/188761238766
+2026-12-05,rapid,Queens Pawn Opening Horwitz Defense,13,black,middlegame,False,25.4,cxd6,Bd8,rn2k1nr/1pp2pp1/p2P1bqp/3Pp3/N3P3/3BB1Pb/PP3P1P/R2QK2R b KQkq - 0 13,https://www.chess.com/game/live/188760535248
+2026-12-05,rapid,Van t Kruijs Opening,19,black,middlegame,False,30.0,d4,Bg4,r1b1k2r/4qpp1/1p1b1n2/pNpp3P/P7/1PPNP3/3P1P2/R1BQK2R b KQkq - 0 19,https://www.chess.com/game/live/188759997806
+2026-12-05,rapid,French Defense Advance Extended Bishop Swap Variation,14,white,middlegame,True,40.6,f3,exf6,rn1qk1nr/2pbb3/4p3/1p1pPp2/p2P2p1/PPP5/2B2PPN/RNBQ1RK1 w kq f6 0 14,https://www.chess.com/game/live/188759713572
+2026-12-05,rapid,French Defense Advance Extended Bishop Swap Variation,15,white,middlegame,True,52.0,Nd3,Qh5+,r2qk1nr/4b2p/1p2pp2/1p1pN3/1n1P3B/P7/5PPP/RN1Q1RK1 w kq - 2 15,https://www.chess.com/game/live/188758591640
+2026-12-05,rapid,French Defense Advance Extended Bishop Swap Variation,19,white,middlegame,True,31.3,Ne6,Qh5+,r2qk1nr/4n2p/1p6/1p1pp3/5N2/P7/5PPP/RN1Q1RK1 w kq - 0 19,https://www.chess.com/game/live/188758591640
+2026-12-05,rapid,French Defense Advance Extended Bishop Swap Variation,22,white,middlegame,False,20.6,Qf3,f4,r6r/3qnk1p/1p3n2/1p1pp2N/8/P7/5PPP/RN1Q1RK1 w - - 6 22,https://www.chess.com/game/live/188758591640
+2026-12-05,rapid,Queens Pawn Opening Horwitz Defense,25,black,middlegame,True,40.7,Rg8,f5,r2q1r2/p1pbbk2/1p1p1p2/3P2p1/2P5/2N2BP1/PPQB1K2/7R b - - 3 25,https://www.chess.com/game/live/188758177894
+2026-12-05,rapid,Scandinavian Defense,23,white,middlegame,False,42.2,bxa4,Rhc1,4r1k1/2p3pp/1rp3b1/8/p2PP1P1/1P1P3P/P2K2B1/R6R w - - 0 23,https://www.chess.com/game/live/188751507512
+2026-12-05,rapid,Queens Gambit Accepted Central Variation,13,black,middlegame,True,25.1,Qxf3,Qxg5,r1b1k2r/1pp1nppp/p2b4/3P1qB1/2B5/2N2Q2/PP3PPP/R3R1K1 b kq - 0 13,https://www.chess.com/game/live/188751148518
+2026-12-05,rapid,Queens Gambit Accepted Central Variation,18,black,middlegame,False,30.0,Rc8,Bc6,r3k2r/1p1bbpp1/p2R3p/8/2B5/2N2P2/PP3P1P/4R1K1 b kq - 0 18,https://www.chess.com/game/live/188751148518
+2026-12-05,rapid,Queens Gambit Accepted Central Variation,24,black,endgame,False,25.4,Be7,Kd7,3bk3/1p4p1/p6p/3N4/1P6/5P2/P4P1P/6K1 b - - 0 24,https://www.chess.com/game/live/188751148518
+2026-12-05,rapid,Reti Opening Pirc Invitation,7,black,opening,True,21.5,Nxc6,bxc6,r2qkb1r/pppbnppp/2Np4/1B6/Q3p3/2P1P3/PP1P1PPP/RNB1K2R b KQkq - 0 7,https://www.chess.com/game/live/188750427656
+2026-12-05,rapid,Reti Opening Pirc Invitation,23,black,middlegame,False,42.7,Be8,Qh5,7R/3bkppp/6q1/3p4/4p3/2P1P1P1/P2P1P1P/2B1K2R b K - 0 23,https://www.chess.com/game/live/188750427656
+2026-12-05,rapid,Reti Opening Pirc Invitation,28,black,middlegame,False,33.9,Qxa2,Qd1+,1R2b2R/3k1pp1/7p/3p4/qB2p3/2P1P1P1/P2P1P1P/6K1 b - - 5 28,https://www.chess.com/game/live/188750427656
+2026-12-05,rapid,Reti Opening Pirc Invitation,37,black,middlegame,True,20.2,Qxc8,Qf3+,2R5/5pp1/R6p/3p1q2/1B2p1P1/1kP1P2K/5P1P/8 b - - 0 37,https://www.chess.com/game/live/188750427656
+2026-12-04,rapid,Philidor Defense Exchange Variation,21,black,middlegame,False,26.8,g6,Qxh4+,r1b2rk1/4npp1/2p2q1p/pp2pP2/4P1PP/2NBR3/PP1Q1K2/6R1 b - - 0 21,https://www.chess.com/game/live/188739535650
+2026-12-04,rapid,Philidor Defense Exchange Variation,22,black,middlegame,False,21.0,Qg7,Qd6,r1b2rk1/4np2/2p2qpp/pp2pPP1/4P2P/2NBR3/PP1Q1K2/6R1 b - - 0 22,https://www.chess.com/game/live/188739535650
+2026-12-04,rapid,Philidor Defense,12,black,opening,False,31.1,Nxh5,Qa5,rnb1k2r/pp2bpp1/2pp1n1p/4q2B/4P3/5NN1/PPP2PPP/R1BQ1RK1 b kq - 8 12,https://www.chess.com/game/live/188738568684
+2026-12-04,rapid,Sicilian Defense,9,white,opening,False,22.7,Ng5,Nh4,rn2k2r/pp2bppp/3q1n2/2p2b2/4p3/N1P2N1P/PP1PQPP1/R1B1KB1R w KQkq - 2 9,https://www.chess.com/game/live/188736468742
+2026-12-04,rapid,Sicilian Defense,25,white,middlegame,True,30.5,Nxh6+,Nxe7+,3r2k1/4b3/p4npp/1pp1qN2/2P1n1P1/2P1Q2P/P2r1PB1/R4RK1 w - - 0 25,https://www.chess.com/game/live/188736468742
+2026-12-04,rapid,Indian Game,27,black,middlegame,False,24.6,hxg5,h5,5rk1/2qp1pp1/2p1p2p/p3P1P1/P1P4P/3Q1N2/2K2b2/1R6 b - - 0 27,https://www.chess.com/game/live/188735069110
+2026-12-04,rapid,Indian Game,34,black,middlegame,False,64.1,Bg7,Bb2,5rk1/3Q1p2/2N1p1p1/p3b1P1/P1P1K3/1q6/8/3R4 b - - 4 34,https://www.chess.com/game/live/188735069110
+2026-12-04,rapid,Indian Game,44,black,middlegame,True,22.8,Qe2+,Qe1+,4krR1/4N3/4pQ2/p5P1/P1P1K3/8/8/3q4 b - - 8 44,https://www.chess.com/game/live/188735069110
+2026-12-04,rapid,Sicilian Defense,14,white,middlegame,True,58.8,h3,Bxg4,r1bq1rk1/pp4bp/6p1/3pp3/6n1/P1NP4/1P1BBPPP/R2QK2R w KQ - 1 14,https://www.chess.com/game/live/188734724308
+2026-12-04,rapid,Bishops Opening,10,black,opening,False,58.6,Bh4,Nd7,rn2k1nr/pp2bpp1/2pp2qp/4p3/4P1b1/1B1P1NN1/PPP2PP1/R1BQ1RK1 b kq - 0 10,https://www.chess.com/game/live/188674022626
+2026-12-04,rapid,Ruy Lopez Opening Cozio Defense,24,white,middlegame,False,37.0,cxd4,Rxe6,6k1/3q1rb1/p1n1r1pp/1p3p2/PP1p1B2/2P2Q1P/3N1PP1/R3R1K1 w - - 0 24,https://www.chess.com/game/live/188672796032
+2026-12-04,rapid,Queens Pawn Opening,47,black,middlegame,False,27.7,Rc6,e2,8/8/8/b4k2/4Np2/3KpP2/2r5/5R2 b - - 5 47,https://www.chess.com/game/live/188672075022
+2026-12-04,rapid,Philidor Defense Exchange Variation,9,black,opening,False,25.4,dxe5,Nh5,rnbqkb1r/1p3pp1/2pp1n1p/p3P3/2B2B2/2N2N2/PP3PPP/R2Q1RK1 b kq - 0 9,https://www.chess.com/game/live/188671768682
+2026-12-04,rapid,Caro Kann Defense Advance Variation,10,white,opening,False,30.6,Ne2,Bxf5,rnb1k2r/pp3ppp/1qp1p3/3pPn2/Pb1P4/2PB1Q2/5PPP/RNB1K1NR w KQkq - 0 10,https://www.chess.com/game/live/188671147544
+2026-12-04,rapid,Caro Kann Defense Advance Variation,18,white,middlegame,False,25.3,Be3,Qh5,rnbq2k1/1p4pp/2p1pr1n/p2p2b1/P2P1N2/2PB1QPP/5P2/RNB2RK1 w - - 0 18,https://www.chess.com/game/live/188671147544
+2026-12-04,rapid,Caro Kann Defense Advance Variation,19,white,middlegame,False,20.5,c4,Qe2,rnb2qk1/1p4pp/2p1pr1n/p2p2b1/P2P1N2/2PBBQPP/5P2/RN3RK1 w - - 2 19,https://www.chess.com/game/live/188671147544
+2026-12-04,rapid,Caro Kann Defense Advance Variation,20,white,middlegame,False,27.7,c5,Qe2,r1b2qk1/1p1n2pp/2p1pr1n/p2p2b1/P1PP1N2/3BBQPP/5P2/RN3RK1 w - - 1 20,https://www.chess.com/game/live/188671147544
+2026-12-04,rapid,French Defense Advance Nimzowitsch System,6,white,opening,False,34.0,Qc3,Qf4,r1bqkbnr/pp3ppp/2n1p3/3pP3/3Q4/5N2/PPP2PPP/RNB1KB1R w KQkq - 1 6,https://www.chess.com/game/live/188670406652
+2026-12-04,rapid,French Defense Advance Nimzowitsch System,39,white,middlegame,False,44.8,Rxd3,Rd5,2N5/5kpp/3R4/8/1q6/3pN1PP/5PK1/8 w - - 0 39,https://www.chess.com/game/live/188670406652
+2026-12-04,rapid,Queens Pawn Opening Zukertort Chigorin Variation,11,black,opening,False,30.1,Bh6,Qd6,r1bqkb1r/1pp1n3/p1n5/3p2Np/3P4/2NBP3/PPQ2PPP/R3K2R b KQkq - 0 11,https://www.chess.com/game/live/188670048754
+2026-12-04,rapid,Queens Pawn Opening Zukertort Chigorin Variation,12,black,opening,False,36.3,Nxg6,Kd7,r1bqk2r/1pp1n3/p1n3Bb/3p2Np/3P4/2N1P3/PPQ2PPP/R3K2R b KQkq - 2 12,https://www.chess.com/game/live/188670048754
+2026-12-03,rapid,Kings Pawn Opening Kings Knight Variation,19,white,middlegame,False,51.4,Qf3,Qh4,1k4r1/p1p1q2p/Bbp1bn2/8/3P4/2P3QP/PP3PP1/RN3RK1 w - - 1 19,https://www.chess.com/game/live/188656132430
+2026-12-03,rapid,Philidor Defense,9,black,opening,False,20.9,Qf6,Qh5,rn2k1nr/pp2bpp1/2pp2qp/4p3/2B1P1b1/2NPBNP1/PPP1QP1P/R4RK1 b kq - 2 9,https://www.chess.com/game/live/188655367246
+2026-12-03,rapid,Philidor Defense,22,black,middlegame,True,36.0,Ne6,Qxc3,r4rk1/pp3pp1/2p2q1p/6n1/4PPQ1/1PN4P/P1PR2K1/5R2 b - - 0 22,https://www.chess.com/game/live/188655367246
+2026-12-03,rapid,Philidor Defense,23,black,middlegame,True,35.7,Qe7,Qxc3,r4rk1/pp3pp1/2pRnq1p/8/4PPQ1/1PN4P/P1P3K1/5R2 b - - 2 23,https://www.chess.com/game/live/188655367246
+2026-12-03,rapid,Philidor Defense,25,black,middlegame,False,21.7,g6,Rxd6,3r1rk1/pp2qpp1/2pRn2p/4P3/5PQ1/1PN4P/P1P3K1/3R4 b - - 0 25,https://www.chess.com/game/live/188655367246
+2026-12-03,rapid,Philidor Defense,27,black,middlegame,True,47.0,Qxg5+,Nxg5,3r1rk1/pp2qp2/2pRn1p1/4P1Qp/5P1P/1PN5/P1P3K1/3R4 b - - 1 27,https://www.chess.com/game/live/188655367246
+2026-12-03,rapid,Bishops Opening,11,black,opening,False,29.3,b6,Be6,rnb1k1nr/pp2bpp1/5q1p/2p1N3/2Bp4/8/PPP1QPPP/R1BN1RK1 b kq - 0 11,https://www.chess.com/game/live/188654794870
+2026-12-03,rapid,French Defense Advance Variation,14,white,middlegame,False,29.8,Nbd2,Nba3,r2qk2r/1pp2p1p/p3p2b/Pb2Pnp1/1PNP4/2P5/4QPPP/RNB2RK1 w kq - 1 14,https://www.chess.com/game/live/188654049124
+2026-12-03,rapid,Queens Pawn Opening Stonewall Attack,8,black,opening,False,25.9,Nxe5,Nb4,r1b1kb1r/1pp2pp1/p1nqpn1p/3pN3/3P4/1P1BP3/PBPN1PPP/R2QK2R b KQkq - 1 8,https://www.chess.com/game/live/188653876506
+2026-12-03,rapid,Ruy Lopez Opening Morphy Defense Exchange Lutikov Variation,20,white,middlegame,False,27.1,dxc6+,Ba3,r6r/1b1k2p1/p1ppRp2/3P3p/2P5/1PNn3P/P4PP1/R1B3K1 w - - 0 20,https://www.chess.com/game/live/188589573008
+2026-12-03,rapid,Ruy Lopez Opening Morphy Defense Exchange Lutikov Variation,22,white,middlegame,False,21.0,Nd5,Ba3,r6r/3k2p1/p1bp1p2/4n2p/2P5/1PN1R2P/P4PP1/R1B3K1 w - - 2 22,https://www.chess.com/game/live/188589573008
+2026-12-03,rapid,Ruy Lopez Opening Morphy Defense Exchange Lutikov Variation,36,white,middlegame,False,20.1,a3,a4,3r4/7r/1k1P4/p2Rp3/2R2pp1/1P6/P4PP1/6K1 w - - 0 36,https://www.chess.com/game/live/188589573008
+2026-12-03,rapid,Ruy Lopez Opening Morphy Defense Exchange Lutikov Variation,38,white,middlegame,True,77.2,b4,Rxf4,3r4/8/1k1r4/p3R3/2R2pp1/PP6/5PP1/6K1 w - - 0 38,https://www.chess.com/game/live/188589573008
+2026-12-03,rapid,Kings Pawn Opening Kings Knight Variation,46,white,middlegame,True,46.1,Rf7,Rff8,2R5/6pk/1r1p2p1/3r4/7P/5RP1/5P1K/8 w - - 2 46,https://www.chess.com/game/live/188588953824
+2026-12-03,rapid,Philidor Defense,10,black,opening,False,21.1,Bf6,Qf6,r1b1k1nr/ppp1bpQ1/2q4p/8/2B5/8/PPP2PPP/RNB2RK1 b kq - 0 10,https://www.chess.com/game/live/188588135082
+2026-12-03,rapid,Philidor Defense,12,black,opening,True,24.5,fxe6,Qxe6,r3k1nr/ppp2pQ1/2q1Rb1p/8/2B5/8/PPP2PPP/RNB3K1 b kq - 0 12,https://www.chess.com/game/live/188588135082
+2026-12-03,rapid,Philidor Defense,14,black,middlegame,False,22.8,Rd8,Qd6,r4knr/ppp5/2q1pbQp/8/2B5/1P6/P1P2PPP/RNB3K1 b - - 0 14,https://www.chess.com/game/live/188588135082
+2026-12-03,rapid,Philidor Defense,18,black,middlegame,False,43.9,Ke7,Rxd2,3rqknr/ppp5/4Bb1p/5Q2/8/1P6/PBPN1PPP/6K1 b - - 4 18,https://www.chess.com/game/live/188588135082
+2026-12-03,rapid,Petrovs Defense,24,white,middlegame,True,31.7,Bd2,Be3,3qr1k1/7p/1p2rpp1/p2b4/Pb6/3P3P/4BPP1/RNBQ1RK1 w - - 6 24,https://www.chess.com/game/live/188587560364
+2026-12-03,rapid,Petrovs Defense,26,white,middlegame,False,31.5,Qd1,Qc1,3qr1k1/7p/1p3pp1/p2b4/P7/3P3P/3QrPP1/RN3RK1 w - - 0 26,https://www.chess.com/game/live/188587560364
+2026-12-03,rapid,Petrovs Defense,27,white,middlegame,True,34.3,f3,Nc3,q3r1k1/7p/1p3pp1/p2b4/P7/3P3P/4rPP1/RN1Q1RK1 w - - 2 27,https://www.chess.com/game/live/188587560364
+2026-12-03,rapid,Kings Pawn Opening,16,black,middlegame,False,48.3,Nxg5,Bxd6,2r1kbnr/5pp1/3Pn1qp/pp4B1/3p3Q/5N2/PPP2PPP/R4RK1 b k - 0 16,https://www.chess.com/game/live/188586980910
+2026-12-03,rapid,Scandinavian Defense,26,white,middlegame,False,26.3,Ne4,Rxh8,2kr1b1r/2p1p3/p7/2qn2B1/5P2/2N3P1/PP2Q2R/R6K w - - 3 26,https://www.chess.com/game/live/188578862232
+2026-12-03,rapid,Scandinavian Defense,30,white,middlegame,True,60.6,Qg4+,Nf2,2k2b2/2p1p3/p7/6B1/2q1NP2/3rnQP1/PP6/R6K w - - 5 30,https://www.chess.com/game/live/188578862232
 2026-11-30,rapid,Philidor Defense,13,white,middlegame,False,58.0,Qg3,Bh6,r4rk1/pp1nbppp/4qn2/3ppN2/8/2NP1Q1P/PPP2PP1/R1B2RK1 w - - 0 13,https://www.chess.com/game/live/188406881988
 2026-11-30,rapid,Philidor Defense,19,white,middlegame,False,21.3,Bxf6,Bxf8,r4rk1/pp2Bppp/4qn2/5N1n/8/5Q1P/PPP2PP1/R4RK1 w - - 1 19,https://www.chess.com/game/live/188406881988
 2026-11-30,rapid,Philidor Defense,20,white,middlegame,False,55.6,Qg4,Rfe1,r4rk1/pp3ppp/4qn2/5N2/8/5Q1P/PPP2PP1/R4RK1 w - - 0 20,https://www.chess.com/game/live/188406881988
@@ -4021,3 +4155,213 @@ date,time_class,opening,move_no,side,phase,sharp,loss,played,best,fen,game
 2025-12-27,rapid,Kings Pawn Opening,68,white,endgame,True,25.8,Bg5,Bg1,8/6Kp/r6P/5P2/2k5/4B3/8/3n4 w - - 4 68,https://www.chess.com/game/live/147247906044
 2025-12-27,rapid,Kings Pawn Opening,71,white,endgame,False,20.8,Kg7,Bxf6,3B4/7K/r4n1P/5P2/2k5/8/8/8 w - - 3 71,https://www.chess.com/game/live/147247906044
 2025-12-27,rapid,Kings Pawn Opening,72,white,endgame,False,21.9,Kh7,Kf8,3Bn3/6K1/r6P/5P2/2k5/8/8/8 w - - 5 72,https://www.chess.com/game/live/147247906044
+2025-12-27,rapid,Kings Pawn Opening,44,white,middlegame,False,68.8,Rf7,d5,8/3n4/8/1p6/pP1Pk1N1/Pb5P/5RP1/6K1 w - - 3 44,https://www.chess.com/game/live/147242494774
+2025-12-27,rapid,Kings Pawn Opening Kings Knight Variation,7,black,opening,True,41.7,Be7,Qxd4,rnb1kbnr/pp3pp1/2pp1q1p/8/3NP3/2N5/PPP1QPPP/R1B1KB1R b KQkq - 1 7,https://www.chess.com/game/live/147225810532
+2025-12-27,rapid,Kings Pawn Opening Kings Knight Variation,29,black,middlegame,False,50.0,g6,Kf7,6k1/pp4p1/2pb4/4p1rp/4R3/1P4PP/PB4K1/8 b - - 0 29,https://www.chess.com/game/live/147225810532
+2025-12-26,rapid,Kings Pawn Opening,13,white,middlegame,True,20.3,Bg5,Qxf6,r2q1rk1/1bppnp1p/p2b1np1/4p3/4P3/PBPP1Q1P/4NPP1/RNB2RK1 w - - 3 13,https://www.chess.com/game/live/147210565050
+2025-12-26,rapid,Kings Pawn Opening,15,white,middlegame,False,23.4,Bxf4,Bf6,r2q1rk1/1bppnp1p/p2b2p1/4p1B1/4Pn2/PBPP1QNP/5PP1/RN3RK1 w - - 7 15,https://www.chess.com/game/live/147210565050
+2025-12-26,rapid,Kings Pawn Opening,27,white,middlegame,True,35.8,Bd7,Bd1,4r1k1/1b6/p1p2rp1/P2p3p/3P2Bn/2P4P/5PP1/RN3RK1 w - - 0 27,https://www.chess.com/game/live/147210565050
+2025-12-26,rapid,Kings Pawn Opening,16,black,middlegame,False,22.0,Nh5,g6,r3kb1r/5pp1/3p1n1p/p1p5/PpPpPP2/1P1P3b/5P1P/RN1BK2R b KQkq - 0 16,https://www.chess.com/game/live/147205404826
+2025-12-26,rapid,Kings Pawn Opening,21,black,middlegame,False,20.5,Bxf5,Bh4,r4r2/5ppk/3p3p/p1p2PbB/PpPpP3/1P1P1PRb/7P/RN2K3 b Q - 2 21,https://www.chess.com/game/live/147205404826
+2025-12-26,rapid,Kings Pawn Opening,24,black,middlegame,False,20.5,h5,Rae8+,r4r2/7k/3p2pp/p1p3b1/PpPp2B1/1P1P1PR1/7P/RN2K3 b Q - 1 24,https://www.chess.com/game/live/147205404826
+2025-12-26,rapid,Kings Pawn Opening,19,white,middlegame,False,21.8,Ng3,g4,2kr3r/ppp2p1p/2n3p1/3np2q/1P1P3b/2PQ3P/P3NPP1/RNB1R1K1 w - - 3 19,https://www.chess.com/game/live/147201255974
+2025-12-26,rapid,Kings Pawn Opening,21,white,middlegame,False,22.1,a3,b5,2kr3r/ppp2p1p/2n5/3np1pq/1P1P4/2PQ2PP/P5P1/RNB1R1K1 w - - 0 21,https://www.chess.com/game/live/147201255974
+2025-12-26,rapid,Kings Pawn Opening,8,white,opening,False,24.3,Be2,Ba2,r1b1kb1r/1pp1qppp/p2p1n2/n3p3/P1B1P3/2P2Q1P/1P1P1PP1/RNB1K1NR w KQkq - 1 8,https://www.chess.com/game/live/147183068480
+2025-12-26,rapid,Kings Pawn Opening,20,white,middlegame,False,22.5,d4,Ng3,1k1r3r/1pp1qpb1/p1n2n1p/4p1p1/PP6/R1PPBQ1P/4NPP1/1N3RK1 w - - 0 20,https://www.chess.com/game/live/147183068480
+2025-12-26,rapid,Kings Pawn Opening,26,white,middlegame,True,40.3,Rc3,bxc6,1k1r3r/2pq1pb1/p1p4p/1PB3p1/P1n5/R4Q1P/5PP1/1N3RK1 w - - 0 26,https://www.chess.com/game/live/147183068480
+2025-12-26,rapid,Kings Pawn Opening,27,white,middlegame,True,35.9,axb5,Rxc4,1k1r3r/2pq1pb1/p6p/1pB3p1/P1n5/2R2Q1P/5PP1/1N3RK1 w - - 0 27,https://www.chess.com/game/live/147183068480
+2025-12-26,rapid,Kings Pawn Opening,28,white,middlegame,True,48.1,Ra3,Rxc4,1k1r3r/2pq1pb1/7p/1pB3p1/2n5/2R2Q1P/5PP1/1N3RK1 w - - 0 28,https://www.chess.com/game/live/147183068480
+2025-12-26,rapid,Kings Pawn Opening,34,white,middlegame,False,32.0,Nb4,Nd4,1kr2br1/5p2/2p1qB1p/1p4p1/8/5Q1P/2N2PP1/3R2K1 w - - 8 34,https://www.chess.com/game/live/147183068480
+2025-12-26,rapid,Kings Pawn Opening,50,white,middlegame,False,45.1,Kf3,Qg7+,8/1rk5/2p4p/5pp1/2p1r3/2Q3PP/5PK1/8 w - - 0 50,https://www.chess.com/game/live/147183068480
+2025-12-25,rapid,Queens Pawn Opening Horwitz Defense,15,black,middlegame,False,26.5,g6,c6,2kr1bnr/1ppbnpp1/p2p3p/3P1P2/3BP2N/3B2PP/PP6/RN2K2R b KQ - 0 15,https://www.chess.com/game/live/147175017158
+2025-12-25,rapid,Queens Pawn Opening Horwitz Defense,24,black,middlegame,False,47.8,Nxd5,Bb5,2kr4/1ppb1r2/p2p1n1p/3P1Pp1/2N3P1/3B3P/PP6/2R2RK1 b - - 2 24,https://www.chess.com/game/live/147175017158
+2025-12-25,rapid,Queens Pawn Opening Horwitz Defense,8,black,opening,True,47.1,Nxf3+,Nxd3+,r1b1kbnr/ppp2pp1/3p1q1p/4n3/5B2/2PBPN2/PP1N1PPP/R2QK2R b KQkq - 0 8,https://www.chess.com/game/live/147172836868
+2025-12-25,rapid,Queens Pawn Opening Horwitz Defense,15,black,middlegame,False,43.1,Bxc4,Nxc4,r4rk1/ppp1bpp1/3pbq1p/n7/2P2B2/3BPN1P/PP1Q1PP1/3R1RK1 b - - 0 15,https://www.chess.com/game/live/147172836868
+2025-12-25,rapid,French Defense Normal Variation,17,black,middlegame,False,21.6,Nxe4,h5,r3kb1r/1pq2pp1/p1pp1n1p/5P2/P1B1PB1P/1Q6/1PP3P1/2KR3R b kq - 7 17,https://www.chess.com/game/live/147168235984
+2025-12-25,rapid,Pirc Defense,13,white,middlegame,True,37.5,Qxg7,Qxa5,1k1r3r/pppq1ppp/3bbn2/n5Q1/4p3/P1PP3P/1P3PP1/RNBBK1NR w KQ - 0 13,https://www.chess.com/game/live/147166665648
+2025-12-25,rapid,Kings Pawn Opening,18,black,middlegame,False,33.8,Nc6,Qxe4+,Q1b1k1nr/1p2npp1/1P1p2qp/6b1/2NpP3/B4N1P/5PP1/4KB1R b Kk - 1 18,https://www.chess.com/game/live/147160460716
+2025-12-25,rapid,Kings Pawn Opening Kings Knight Variation,10,black,opening,False,31.8,dxe5,Nd7,rn2k1nr/ppp1bpp1/3p2qp/4P3/2BP4/5NP1/PP3P1P/RNB2QK1 b kq - 0 10,https://www.chess.com/game/live/147160063374
+2025-12-24,rapid,Queens Pawn Opening Horwitz Defense,9,black,opening,False,42.9,Bd6,exf4,r1b1kbnr/ppp2pp1/2n4p/3Qpq2/4NB2/2P1PN2/PP3PPP/R3KB1R b KQkq - 3 9,https://www.chess.com/game/live/147136661564
+2025-12-24,rapid,Queens Pawn Opening Horwitz Defense,28,black,middlegame,False,22.3,Rg6,Rxd8,3R2r1/pp3p1k/2b2B2/6p1/5P2/2P1P3/PP4PP/6K1 b - - 0 28,https://www.chess.com/game/live/147136661564
+2025-12-24,rapid,Scandinavian Defense,33,white,endgame,False,62.6,g4,Kf3,8/p7/2k4p/5Pp1/8/6PP/6K1/8 w - - 1 33,https://www.chess.com/game/live/147134940958
+2025-12-24,rapid,Kings Pawn Opening,16,white,middlegame,True,39.2,Bg5,Qxc6,r2qr1k1/p1p1bp1p/bpn2npB/4p3/8/1BPP1QNP/PP3PP1/RN3RK1 w - - 2 16,https://www.chess.com/game/live/147134543820
+2025-12-24,rapid,Kings Pawn Opening,17,white,middlegame,True,37.5,Qxd3,Qxc6,r3r1k1/p1p1bp1p/bpn2np1/4p1B1/8/1BPq1QNP/PP3PP1/RN3RK1 w - - 0 17,https://www.chess.com/game/live/147134543820
+2025-12-24,rapid,Kings Pawn Opening,23,white,middlegame,True,35.7,Nxb5,Ne4,4r1k1/p1p2p1p/2n2bp1/1p2p3/8/NBP3NP/PP1r1PP1/5RK1 w - - 2 23,https://www.chess.com/game/live/147134543820
+2025-12-24,rapid,Kings Pawn Opening,25,white,middlegame,True,36.2,Nd5,Ne4,3r2k1/2N2p1p/2n2bp1/p3p3/8/1BP3NP/PP1r1PP1/5RK1 w - - 1 25,https://www.chess.com/game/live/147134543820
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,29,black,endgame,False,21.7,Nb6,Ke7,5k2/3n1pp1/p6p/1p1p4/6PP/1PK2P2/P2N4/8 b - - 1 29,https://www.chess.com/game/live/147134315254
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,43,black,endgame,True,22.8,Kf6,Kh5,8/8/p5kp/4N3/P4K1P/5P2/8/6n1 b - - 8 43,https://www.chess.com/game/live/147134315254
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,49,black,endgame,True,32.3,Nf7,Nf3,8/8/N6p/4n2K/P1k4P/8/8/8 b - - 3 49,https://www.chess.com/game/live/147134315254
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,59,black,endgame,True,37.5,Kd5,Kb3,8/8/N6K/8/P1k5/8/8/8 b - - 0 59,https://www.chess.com/game/live/147134315254
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,60,black,endgame,True,35.0,Kc6,Kc4,8/8/N7/3k2K1/P7/8/8/8 b - - 2 60,https://www.chess.com/game/live/147134315254
+2025-12-24,rapid,Nimzowitsch Larsen Attack Modern Variation,5,black,opening,False,31.8,exf4,Qg6,rnb1kbnr/ppp2pp1/3p1q1p/4p3/2P2P2/1P2P3/PB1P2PP/RN1QKBNR b KQkq - 0 5,https://www.chess.com/game/live/147130605692
+2025-12-24,rapid,Kings Pawn Opening,13,white,middlegame,False,40.7,Nd2,Bb3,r2q2k1/pppbnpbp/3prnp1/4p1B1/B3P3/2PP1Q1P/PP2NPP1/RN3RK1 w - - 7 13,https://www.chess.com/game/live/147126524866
+2025-12-24,rapid,Kings Pawn Opening,30,white,middlegame,True,81.1,Nxe4,Qxf7+,6k1/1p3p1p/2nN2p1/2pQ4/q3rp2/7P/5PP1/6K1 w - - 0 30,https://www.chess.com/game/live/147126524866
+2025-12-24,rapid,Center Game,42,black,endgame,False,93.5,Rh7,Ne4+,7r/1p4R1/2p2Kpk/2np3p/p6P/8/5P2/8 b - - 3 42,https://www.chess.com/game/live/147125637950
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,16,black,middlegame,False,21.4,Bxc5,Bd6,r1n1k1nr/2pbbpp1/p5qp/1pBPp3/1P2P1P1/2N2N1P/P4PB1/R2Q1RK1 b kq - 0 16,https://www.chess.com/game/live/147125159492
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,22,black,middlegame,True,21.1,c6,Bxe2,r1n2rk1/2p1npp1/p4q1p/1bPP4/1N2P1P1/5P1P/P3N1B1/R2Q1RK1 b - - 0 22,https://www.chess.com/game/live/147125159492
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,24,black,middlegame,False,21.7,cxd5,Qd4+,r1n2rk1/4npp1/p1p2q1p/2PP4/PN2P1P1/5P1P/4Q1B1/R4RK1 b - - 0 24,https://www.chess.com/game/live/147125159492
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,30,black,middlegame,True,24.7,Qf6,Qxc5+,r4rk1/4npp1/7p/p1P3q1/P4PP1/7P/4Q1B1/R4RK1 b - - 0 30,https://www.chess.com/game/live/147125159492
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,51,black,endgame,False,29.7,Rg5+,Re6,8/6pk/6rp/R6K/8/8/8/8 b - - 6 51,https://www.chess.com/game/live/147125159492
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,56,black,endgame,True,36.9,g5+,Kh4,8/8/6p1/7k/5K2/8/8/8 b - - 5 56,https://www.chess.com/game/live/147125159492
+2025-12-24,rapid,Kings Pawn Opening,21,white,middlegame,False,27.2,f3,Re1,3r3r/pkp1qp1n/3p4/4p3/4P1Q1/2PP4/PP3PP1/R2B1RK1 w - - 0 21,https://www.chess.com/game/live/147104045230
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,35,black,middlegame,False,52.3,Kc7,Kc8,3r4/1p1k4/p1p5/6N1/bP6/3R1PP1/3p3P/6K1 b - - 3 35,https://www.chess.com/game/live/147103816684
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,43,black,endgame,False,20.1,Bh5,a5,8/8/p2N4/2p2P2/1k4b1/6P1/5K1P/8 b - - 0 43,https://www.chess.com/game/live/147103816684
+2025-12-24,rapid,Kings Pawn Opening Kings Knight Variation,46,black,endgame,True,34.1,c3,a5,8/5N2/p7/8/1kp5/6P1/5K1P/8 b - - 0 46,https://www.chess.com/game/live/147103816684
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,19,white,middlegame,False,38.3,Rd1,Qf4,r2q1k1r/1p2np2/p4Np1/2pp1b1p/7Q/2PP4/PP3PPP/RN2R1K1 w - - 6 19,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,20,white,middlegame,False,24.0,d4,g4,r2q1k1r/4np2/p4Np1/1ppp1b1p/7Q/2PP4/PP3PPP/RN1R2K1 w - - 0 20,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,21,white,middlegame,False,27.9,Na3,g4,r2q1k1r/4np2/p4Np1/1p1p1b1p/2pP3Q/2P5/PP3PPP/RN1R2K1 w - - 0 21,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,22,white,middlegame,False,25.6,Rd2,g4,1r1q1k1r/4np2/p4Np1/1p1p1b1p/2pP3Q/N1P5/PP3PPP/R2R2K1 w - - 2 22,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,24,white,middlegame,False,20.3,a3,Ne3,1r1q1k1r/4np2/5Np1/p2p1b1p/1ppP3Q/2P5/PPNR1PPP/R5K1 w - - 0 24,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,27,white,middlegame,True,33.5,h3,Qe5,5k1r/4np2/1q3Np1/p2p1b1p/2pP4/PrP3Q1/2NR1PPP/R5K1 w - - 3 27,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Sicilian Defense Bowdler Attack,55,white,endgame,False,43.3,Rg3,Ra6,8/8/6R1/3r3p/7k/8/6K1/8 w - - 0 55,https://www.chess.com/game/live/147081749538
+2025-12-23,rapid,Kings Pawn Opening,11,white,opening,True,28.1,dxc6,Nxe2,r2q1rk1/ppp1bppp/2n2n2/3P4/8/2PP2Q1/PP2bPPP/RNB1K1NR w KQ - 0 11,https://www.chess.com/game/live/147079672694
+2025-12-23,rapid,Kings Pawn Opening,20,white,middlegame,True,35.5,Kh1,Qf2,5rk1/prp2ppp/5n2/8/3P2bQ/2P1qN2/PP4PP/RN3RK1 w - - 0 20,https://www.chess.com/game/live/147079672694
+2025-12-23,rapid,Kings Pawn Opening,23,white,middlegame,True,38.0,Rxc7,Nc4,5rk1/p1p2ppp/5n2/8/3P2bQ/4qN2/Pr1N2PP/R1R4K w - - 2 23,https://www.chess.com/game/live/147079672694
+2025-12-23,rapid,Kings Pawn Opening,25,white,middlegame,True,31.2,Qg3,Rg1,5rk1/p1R2ppp/5n2/8/3P3Q/5N2/Pr2q1PP/R6K w - - 1 25,https://www.chess.com/game/live/147079672694
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,20,black,middlegame,False,24.3,d4,Bg5,r4rk1/1p1nnppq/2p2b1p/P2pp2B/P3P3/3P1QPP/2PBNP2/R4R1K b - - 0 20,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,22,black,middlegame,True,25.6,Bxe7,Rxe7,r3r1k1/1p1nBppq/2p2b1p/P3p2B/P2pP3/3P1QPP/2P1NP2/R4R1K b - - 0 22,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,24,black,middlegame,False,26.9,h5,Nc5,r3r1k1/1p1nbp1q/2p3pp/P3p3/P2pP1B1/2PP1QPP/4NP2/R4R1K b - - 1 24,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,43,black,middlegame,False,29.7,Kf6,Ra2+,8/5pk1/1N4p1/1Rp4p/1b1pP3/r2P2PP/4KP2/8 b - - 11 43,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,51,black,middlegame,True,48.1,Rh2,Be1,8/5pk1/1R6/2p1NPp1/1b1pP1Pp/3P1K1P/2r5/8 b - - 7 51,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,52,black,middlegame,True,41.7,Rxh3+,Be1,8/1R3pk1/8/2p1NPp1/1b1pP1Pp/3P1K1P/7r/8 b - - 9 52,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,56,black,middlegame,True,21.6,Kh7,Kf8,8/6k1/6R1/2p1NPp1/1b1pP1Pp/3Pr3/6K1/8 b - - 4 56,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Pawn Opening Leonardis Variation,57,black,middlegame,False,21.8,Ba5,c4,8/7k/8/2p1NPR1/1b1pP1Pp/3Pr3/6K1/8 b - - 0 57,https://www.chess.com/game/live/147078001880
+2025-12-23,rapid,Kings Gambit Accepted Becker Defense,6,black,opening,False,20.9,Bg4,g5,rnb1kbnr/ppp2pp1/3p1q1p/8/3PPp2/5N2/PPP1B1PP/RNBQ1RK1 b kq - 1 6,https://www.chess.com/game/live/147062587632
+2025-12-23,rapid,Kings Gambit Accepted Becker Defense,10,black,opening,False,25.7,Qg6,g5,r3k1nr/ppp1bpp1/2np1q1p/8/3PPpB1/2P4P/PP4P1/RNBQ1RK1 b kq - 2 10,https://www.chess.com/game/live/147062587632
+2025-12-23,rapid,Kings Gambit Accepted Becker Defense,30,black,endgame,False,29.7,g5,Kc5,8/ppp2pp1/3k3p/3P4/2P5/4K2P/PP4P1/8 b - - 0 30,https://www.chess.com/game/live/147062587632
+2025-12-23,rapid,Kings Gambit Accepted Becker Defense,31,black,endgame,True,22.8,f5,Ke5,8/ppp2p2/3k3p/3P2p1/2P5/1P2K2P/P5P1/8 b - - 0 31,https://www.chess.com/game/live/147062587632
+2025-12-23,rapid,Kings Gambit Accepted Becker Defense,32,black,endgame,False,25.4,fxg4,Ke5,8/ppp5/3k3p/3P1pp1/2P3P1/1P2K2P/P7/8 b - - 0 32,https://www.chess.com/game/live/147062587632
+2025-12-23,rapid,Kings Gambit Accepted Becker Defense,36,black,endgame,True,28.9,Kd4,Kb4,8/2p5/1p4Kp/p1kP2p1/2P3P1/1P6/P7/8 b - - 3 36,https://www.chess.com/game/live/147062587632
+2025-12-23,rapid,Scandinavian Defense,9,white,opening,False,21.5,c3,Qe4,r3kbnr/pp1n1ppp/2p1p3/q3P3/2Bp4/5Q1P/PPPP1PP1/RNB1R1K1 w kq - 4 9,https://www.chess.com/game/live/147060602296
+2025-12-23,rapid,Kings Pawn Opening,10,white,opening,False,30.9,h3,Qh5+,r1bqkb1r/ppp4p/3p3n/4pp2/2B5/3P1Q2/PPP2PPP/RNB1K2R w KQkq - 0 10,https://www.chess.com/game/live/147060350646
+2025-12-23,rapid,Kings Pawn Opening,11,white,opening,False,27.8,Bd5,Bxh6,r1b1kb1r/ppp1q2p/3p3n/4pp2/2B5/3P1Q1P/PPP2PP1/RNB1K2R w KQkq - 1 11,https://www.chess.com/game/live/147060350646
+2025-12-23,rapid,Kings Pawn Opening,12,white,opening,False,31.7,Bc4,Bxc6+,r1b1kb1r/pp2q2p/2pp3n/3Bpp2/8/3P1Q1P/PPP2PP1/RNB1K2R w KQkq - 0 12,https://www.chess.com/game/live/147060350646
+2025-12-23,rapid,Kings Pawn Opening,13,white,middlegame,False,24.0,Bb3,Bxh6,r1b1kb1r/pp2q2p/2p4n/3ppp2/2B5/3P1Q1P/PPP2PP1/RNB1K2R w KQkq - 0 13,https://www.chess.com/game/live/147060350646
+2025-12-22,rapid,Kings Pawn Opening,9,white,opening,False,24.3,Be2,Qxg6+,r1b1k1nr/1pppq1b1/p1n2ppp/4p3/4P3/2PP1NQP/PP3PP1/RNB1KB1R w KQkq - 0 9,https://www.chess.com/game/live/147045115650
+2025-12-22,rapid,Kings Pawn Opening,35,white,middlegame,False,21.4,Re1,g4,7k/8/2Rp1rnp/1p3rp1/1P6/2Pq1p1P/1P1B1QP1/5RK1 w - - 0 35,https://www.chess.com/game/live/147045115650
+2025-12-22,rapid,Queens Pawn Opening Horwitz Defense,25,black,middlegame,True,41.9,Kb6,Bxg7,3r2n1/2k3R1/2p4p/pp1p4/3b3P/2NB2P1/PPP5/1K1R4 b - - 1 25,https://www.chess.com/game/live/147043287378
+2025-12-22,rapid,Kings Pawn Opening Kings Knight Variation,29,black,middlegame,False,44.5,Nc4,Re6,4r2k/pp1r1pq1/1np3p1/3p2B1/8/2PB1RP1/P1Q2P1P/6K1 b - - 0 29,https://www.chess.com/game/live/147040920016
+2025-12-22,rapid,Kings Pawn Opening,27,white,middlegame,True,37.2,Nd5,Rdb1,1k1r4/npp5/p1n2p1p/P3p1p1/2Pr4/1RNP1B1P/5PP1/3R2K1 w - - 9 27,https://www.chess.com/game/live/147035241352
+2025-12-22,rapid,Kings Gambit Accepted Kings Knight Gambit,8,black,opening,False,27.2,c5,Nd7,rnb1kbnr/1p3pp1/p1pp1q1p/3P4/2B1Pp2/2N2N2/PPP3PP/R1BQ1RK1 b kq - 0 8,https://www.chess.com/game/live/147019247198
+2025-12-22,rapid,Kings Pawn Opening,9,white,opening,False,38.0,Bb5+,Nxd4,r3kb1r/ppp2p1p/3pbqpn/4p3/2BnP3/3P3P/PPP1NPP1/RNBQK2R w KQkq - 3 9,https://www.chess.com/game/live/147018835208
+2025-12-21,rapid,Kings Pawn Opening Kings Knight Variation,37,black,middlegame,False,22.0,Bxd5,Ra8,3R4/r5pk/p1b2p1p/1pKN4/2p1PN2/6PP/1P3P2/2n5 b - - 3 37,https://www.chess.com/game/live/147010922314
+2025-12-21,rapid,Kings Pawn Opening,22,white,middlegame,False,29.0,Qe3,Nc2,r5k1/p5pp/1q1p4/1p2rp2/2p1b3/N1P5/PP1Q1PPP/R1B1R1K1 w - - 2 22,https://www.chess.com/game/live/147009658962
+2025-12-21,rapid,French Defense Normal Variation,10,black,opening,True,28.5,Bf6,Qg6,rnb1k1nr/1pp1bpp1/p2p3p/3Pp3/4P3/2NQBN1P/PPP1BPq1/2KR3R b kq - 1 10,https://www.chess.com/game/live/147002936656
+2025-12-21,rapid,Kings Pawn Opening,29,white,middlegame,False,35.6,Nxc5,Rfe1,3r1rk1/4b2p/6p1/Ppp2q2/3pN3/1P1Q4/5PPP/2R2RK1 w - - 0 29,https://www.chess.com/game/live/147001366490
+2025-12-21,rapid,Center Game,21,black,middlegame,False,28.9,c5,Rae8,r4rk1/p1qn1p1p/1pp5/5Q2/P7/2N5/2P3PP/1R3R1K b - - 0 21,https://www.chess.com/game/live/147000351452
+2025-12-21,rapid,Queens Pawn Opening Horwitz Defense,12,black,opening,False,21.6,O-O,Qe6,r1b1k2r/ppp1bppp/2np1q2/3n4/3P3N/1P2P1P1/PB1N1PBP/1R1QK2R b Kkq - 6 12,https://www.chess.com/game/live/146994236766
+2025-12-21,rapid,Queens Pawn Opening Horwitz Defense,22,black,middlegame,False,33.4,c6,d5,r4rk1/ppp2ppp/3p1b2/n7/3P4/PP2P1PP/1B1N1P1K/1R3R2 b - - 4 22,https://www.chess.com/game/live/146994236766
+2025-12-21,rapid,Queens Pawn Opening Horwitz Defense,53,black,endgame,False,33.0,Kc5,Rg2,8/6p1/7p/3k4/5PPP/3K4/pr6/R7 b - - 2 53,https://www.chess.com/game/live/146994236766
+2025-12-21,rapid,Queens Pawn Opening Horwitz Defense,59,black,endgame,False,31.6,Kd1,Ke3,8/6p1/7p/8/5PPr/1K6/p1Rk4/8 b - - 7 59,https://www.chess.com/game/live/146994236766
+2025-12-21,rapid,Modern Defense with,16,white,middlegame,False,29.7,Be5,Bh2,r2q1rk1/1p1n1pb1/p4n1p/3p2p1/3N1B2/2P2Q1P/PP3PP1/RN2R1K1 w - - 0 16,https://www.chess.com/game/live/146979908096
+2025-12-21,rapid,Modern Defense with,22,white,middlegame,False,32.0,b3,Ne3,4rrk1/3q1pb1/7p/pp1p1Rp1/3Nn3/2P2Q1P/PPN2PP1/3R2K1 w - - 0 22,https://www.chess.com/game/live/146979908096
+2025-12-21,rapid,Modern Defense with,26,white,middlegame,True,35.3,Na6,Nb5,4rrk1/2q2pb1/7p/3R2p1/1N1N4/1Pn2Q1P/P4PP1/3R2K1 w - - 1 26,https://www.chess.com/game/live/146979908096
+2025-12-21,rapid,Kings Pawn Opening,7,white,opening,True,28.1,Bb3,d4,r1bqk2r/ppp2p1p/2np1np1/2b1p3/2B1P3/2P2Q1P/PP1P1PP1/RNB1K1NR w KQkq - 0 7,https://www.chess.com/game/live/146979350678
+2025-12-21,rapid,Kings Pawn Opening,15,white,middlegame,False,36.7,Rab1,exd5,r2q1r2/2p2pkp/2n1bnp1/1pbpp1B1/p3P3/P1PP1Q1P/1PBNNPP1/R4RK1 w - - 0 15,https://www.chess.com/game/live/146979350678
+2025-12-20,rapid,Kings Pawn Opening,7,white,opening,False,29.5,b3,Bd2,r1bqkb1r/ppp1np1p/2n3p1/8/4P3/6Q1/PPP2PPP/RNB1KBNR w KQkq - 0 7,https://www.chess.com/game/live/146967533278
+2025-12-20,rapid,Kings Pawn Opening,10,white,opening,False,38.8,c4,Nd2,r1bq1rk1/ppp1npbp/6p1/4n3/4P3/1PP3Q1/PB3PPP/RN2KBNR w KQ - 3 10,https://www.chess.com/game/live/146967533278
+2025-12-20,rapid,Kings Pawn Opening,18,white,middlegame,False,69.0,Qe3,Ne2,r1b2r2/pp3pkp/6p1/2pN4/2Pnq3/1PQ5/P4PPP/3RKBNR w K - 0 18,https://www.chess.com/game/live/146967533278
+2025-12-20,rapid,Kings Pawn Opening,35,white,middlegame,True,45.3,Bg2,Rxf7+,1r6/2R2pkp/6p1/3B1q2/1p3P2/1P2P2P/P2RK3/8 w - - 2 35,https://www.chess.com/game/live/146967533278
+2025-12-20,rapid,Kings Pawn Opening,46,white,middlegame,False,24.1,Kg4,Kh2,5r2/R3Rpkp/6p1/8/1p3P2/1P2P1KP/P5B1/4q3 w - - 24 46,https://www.chess.com/game/live/146967533278
+2025-12-20,rapid,Van t Kruijs Opening,5,black,opening,False,28.2,Nf6,d5,rnb1kbnr/ppp2ppp/3p2q1/4p3/6PP/3PP3/PPP1BP2/RNBQK1NR b KQkq - 0 5,https://www.chess.com/game/live/146958379188
+2025-12-20,rapid,Van t Kruijs Opening,9,black,opening,False,30.2,Nd5,h6,rn2kb1r/ppp1nppp/3p2q1/4p1P1/6QP/3PP3/PPP2P2/RNB1K1NR b KQkq - 0 9,https://www.chess.com/game/live/146958379188
+2025-12-20,rapid,Bishops Opening,17,black,middlegame,False,26.1,d6,Bxa3,5rk1/1bppbpp1/1p3n1p/nP2p3/2B1P2P/N1PP1NP1/5P2/B4RK1 b - - 2 17,https://www.chess.com/game/live/146955613310
+2025-12-20,rapid,Bishops Opening,32,black,middlegame,False,21.2,Nd4,Rf8,R2b2k1/6p1/1p1pn2p/1Pp1pr2/2P3nP/1BBP1NP1/5PK1/8 b - - 1 32,https://www.chess.com/game/live/146955613310
+2025-12-20,rapid,French Defense Normal Variation,5,black,opening,False,26.1,h6,e5,rnb1kb1r/ppp1nppp/3ppq2/8/3PP3/2PB1N2/PP3PPP/RNBQK2R b KQkq - 2 5,https://www.chess.com/game/live/146941238696
+2025-12-20,rapid,French Defense Steinitz Attack,20,white,middlegame,False,20.0,Qxh7,Nf3,rq2kr2/1b1p1pQp/pp1bp1n1/8/1P1N4/2P4P/3PBPP1/R1B2RK1 w q - 3 20,https://www.chess.com/game/live/146940962200
+2025-12-19,rapid,Kings Pawn Opening,15,white,middlegame,False,27.4,dxe5,Na3,r1r3k1/p1p1npbp/1p1p1qp1/1N2p3/1PbPP3/2P1BQ1P/1P3PP1/R3K1NR w KQ - 1 15,https://www.chess.com/game/live/146897646524
+2025-12-19,rapid,Kings Pawn Opening,26,white,middlegame,True,22.6,Ke2,Kd2,r1r3k1/p1p2p1p/1p1p2p1/5b2/3P4/3nN1B1/1P3P2/R3K1R1 w Q - 2 26,https://www.chess.com/game/live/146897646524
+2025-12-19,rapid,Kings Pawn Opening Kings Knight Variation,24,black,middlegame,False,42.3,Ne7,Qe7,rn2k1n1/5pp1/2p2q2/p3p3/4PP2/1PBQ4/P1P5/1K1R4 b q - 0 24,https://www.chess.com/game/live/146894120058
+2025-12-18,rapid,Nimzowitsch Defense,20,white,middlegame,True,26.8,Rb3,Be3,r2n1rk1/3bbppp/p7/3pp2Q/2PqP3/R2P3P/5PP1/1NBB1RK1 w - - 0 20,https://www.chess.com/game/live/146872175448
+2025-12-18,rapid,Nimzowitsch Defense,38,white,middlegame,True,35.4,Qc2,Qxa3,3r2k1/2r2pp1/4nb1p/4p3/1q2P3/p2QB2P/3N1PP1/R2R2K1 w - - 2 38,https://www.chess.com/game/live/146872175448
+2025-12-18,rapid,Kings Pawn Opening,4,white,opening,True,35.8,Qf3,Qxe5+,rnbqkbnr/1ppp1p1p/p5p1/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 4,https://www.chess.com/game/live/146856226694
+2025-12-18,rapid,Kings Pawn Opening,27,white,middlegame,False,24.5,d4,Rb5,1r4k1/1q3pb1/3p2pp/R1p1p3/P3P3/2PPQ2P/4NPPK/8 w - - 2 27,https://www.chess.com/game/live/146856226694
+2025-12-18,rapid,Kings Pawn Opening,33,white,middlegame,False,22.8,Rb7,Rb8+,6k1/5pb1/2Np2pp/1R6/P3PQ2/2qr3P/5PPK/8 w - - 7 33,https://www.chess.com/game/live/146856226694
+2025-12-18,rapid,Kings Pawn Opening,37,white,middlegame,True,45.9,Rf8+,Ne7+,6k1/5R2/3p2pp/3Nb3/P1q1PQ2/3r3P/5PPK/8 w - - 1 37,https://www.chess.com/game/live/146856226694
+2025-12-18,rapid,Kings Pawn Opening,40,white,middlegame,True,76.0,Rf8+,Nxg6+,7k/4NR2/3p2pp/4b3/P1q1PQ2/3r3P/5PPK/8 w - - 7 40,https://www.chess.com/game/live/146856226694
+2025-12-18,rapid,Kings Pawn Opening,8,black,opening,True,32.7,Qg7,hxg5,r1b1k1nr/ppp1bp2/2np1qpp/4p1B1/2B1P2Q/3P1N1P/PPP2PP1/RN2K2R b KQkq - 3 8,https://www.chess.com/game/live/146855667436
+2025-12-18,rapid,Sicilian Defense Bowdler Attack,7,white,opening,False,24.9,Bd3,Bxc6,r2qkbnr/1p1b1ppp/p1npp3/1Bp5/P3P3/5Q2/1PPPNPPP/RNB1K2R w KQkq - 0 7,https://www.chess.com/game/live/146855597202
+2025-12-18,rapid,Sicilian Defense Bowdler Attack,14,white,middlegame,False,22.8,Be2,c4,r2q1rk1/1p1bbppp/p2p1n2/4p3/P3P3/2PB2QP/1P3PP1/RNB2RK1 w - - 1 14,https://www.chess.com/game/live/146855597202
+2025-12-17,rapid,Center Game,11,black,opening,False,37.2,Bh3,Bxe2,rn2k1nr/p3bpp1/2pp2qp/4p3/4P1b1/2N1B3/PPP1BPPP/R2QNRK1 b kq - 9 11,https://www.chess.com/game/live/146849592530
+2025-12-17,rapid,Center Game,22,black,middlegame,False,21.0,Nca6,Nb5,1n1b1rk1/2nb1pp1/1P1p2qp/r1p1p3/4P3/2N1BB2/5PPP/1R1QNRK1 b - - 0 22,https://www.chess.com/game/live/146849592530
+2025-12-17,rapid,Center Game,42,black,middlegame,False,23.9,Rb1,f5,1r4k1/4b1p1/3pPpqp/2pQp3/8/4BP1P/5P1K/5R2 b - - 2 42,https://www.chess.com/game/live/146849592530
+2025-12-17,rapid,Scandinavian Defense,13,white,middlegame,True,30.3,Be2,Re1,r1b1k2r/1pp2ppp/p7/2bpn3/3p4/2PB3P/PP1P1PP1/RNB2RK1 w kq - 0 13,https://www.chess.com/game/live/146815151646
+2025-12-17,rapid,Scandinavian Defense,24,white,middlegame,True,29.4,Bxa6,Bd5,1r2r1k1/1Bp2ppp/p7/4nb2/8/B1P4P/P4PP1/2RR2K1 w - - 1 24,https://www.chess.com/game/live/146815151646
+2025-12-17,rapid,Kings Pawn Opening,18,white,middlegame,False,28.2,a6,Bxd5,r2qk2r/3n1pbp/4b1p1/Pp1np3/8/1BPP1Q1P/4NPP1/RNB2RK1 w kq - 1 18,https://www.chess.com/game/live/146815004660
+2025-12-16,rapid,Kings Pawn Opening,8,white,opening,False,22.5,Bg5,Nf3,rn1qkb1r/ppp2p2/3p1n2/4p2p/2B1P1b1/3P2Q1/PPP2PP1/RNB1K1NR w KQkq - 0 8,https://www.chess.com/game/live/146800779148
+2025-12-16,rapid,Kings Pawn Opening,12,white,opening,False,21.0,Nxf6+,Ne2,r2qk2r/ppp2pb1/2npbn2/3Np1Bp/2B1P3/3P1PQ1/PPP3P1/R3K1NR w KQkq - 5 12,https://www.chess.com/game/live/146800779148
+2025-12-16,rapid,Kings Pawn Opening,29,white,middlegame,False,52.3,f3,Rbb1,8/p7/1p1pk3/1P1p2p1/P2P2P1/1RP3K1/3rrP2/5R2 w - - 5 29,https://www.chess.com/game/live/146771281016
+2025-12-16,rapid,Kings Pawn Opening Kings Knight Variation,13,black,middlegame,False,47.8,Bg5,Ne7,rn2k1nr/p4pp1/3p2qp/3Qp3/4P2b/6P1/PPP1BP1P/R1B2K2 b kq - 0 13,https://www.chess.com/game/live/146768774400
+2025-12-16,rapid,Kings Pawn Opening Kings Knight Variation,14,black,middlegame,True,43.1,exf4,Ne7,rn2k1nr/p4pp1/3p2qp/3Qp1b1/4PP2/6P1/PPP1B2P/R1B2K2 b kq - 0 14,https://www.chess.com/game/live/146768774400
+2025-12-16,rapid,Kings Pawn Opening Kings Knight Variation,24,black,middlegame,False,26.3,Qe7,Qg5,3q2nr/6p1/3p2kp/4Pp2/3Q4/3B4/PPP1K2p/R7 b - - 1 24,https://www.chess.com/game/live/146768774400
+2025-12-16,rapid,Kings Pawn Opening Kings Knight Variation,26,black,middlegame,False,80.1,Kh7,Qg5,6nr/4q1p1/3p2kp/4Pp2/8/3B4/PPP1K3/6Q1 b - - 0 26,https://www.chess.com/game/live/146768774400
+2025-12-15,rapid,Kings Pawn Opening Kings Knight Variation,18,black,middlegame,False,36.6,Kf7,g6,r3kbr1/1b4p1/n1p2p1p/1p2p3/p3P2N/P1N3BP/1PPR1PP1/5RK1 b q - 4 18,https://www.chess.com/game/live/146768651376
+2025-12-15,rapid,Scandinavian Defense,32,white,middlegame,False,25.9,Rfe1,Rc3,2k3r1/2p5/1p2p3/1P1bn3/7N/7P/5PP1/2R2RK1 w - - 0 32,https://www.chess.com/game/live/146768449750
+2025-12-15,rapid,Scandinavian Defense,35,white,middlegame,False,23.6,Kh2,Re3,2k3r1/2p5/1p2R3/1P6/8/7P/5Pb1/2R3K1 w - - 0 35,https://www.chess.com/game/live/146768449750
+2025-12-15,rapid,Scandinavian Defense,60,white,endgame,False,36.2,Ke3,Kc3,8/8/2k4P/1p2Pb2/3K4/8/8/8 w - - 1 60,https://www.chess.com/game/live/146768449750
+2025-12-15,rapid,Queens Pawn Opening Horwitz Defense,9,black,opening,True,23.6,Nxe5,dxe5,r1b1kbnr/pp1nqpp1/2pp3p/4P3/4NB2/3BPN2/PPPQ1PPP/R3K2R b KQkq - 0 9,https://www.chess.com/game/live/146731727098
+2025-12-15,rapid,Kings Pawn Opening,30,black,middlegame,False,46.3,Nd6,Nc4,r1n2r2/1p4k1/pnp1bp2/4p1p1/1P2P3/2P2N2/1B2BP2/2KR3R b - - 1 30,https://www.chess.com/game/live/146730837998
+2025-12-15,rapid,Kings Pawn Opening,36,black,middlegame,False,46.5,Nxe4,Nc4,r4r2/6k1/1ppnbp2/4p1p1/1P2P3/8/1B1R1P1R/1BK5 b - - 0 36,https://www.chess.com/game/live/146730837998
+2025-12-15,rapid,Kings Pawn Opening,11,white,opening,False,29.0,exf5,Bc2,rn2k1nr/1bppq2p/3b2p1/1p2pp2/p3P3/P1PP1Q1P/1P3PP1/RNBBK1NR w KQkq - 0 11,https://www.chess.com/game/live/146730684328
+2025-12-14,rapid,French Defense Steinitz Attack,3,white,opening,False,21.1,Qf3,d4,rnb1kbnr/pppp1ppp/4p3/4P3/7q/8/PPPP1PPP/RNBQKBNR w KQkq - 1 3,https://www.chess.com/game/live/146724172212
+2025-12-14,rapid,Kings Pawn Opening,13,white,middlegame,False,44.7,Qf4,Qe3,r3kb1r/pppnqp1p/6p1/3Pn3/4P3/2P2Q1P/PP3PP1/RNB1K1NR w KQkq - 0 13,https://www.chess.com/game/live/146723569418
+2025-12-14,rapid,Kings Pawn Opening Kings Knight Variation,17,black,middlegame,False,26.5,cxb4,Nxd5,r4rk1/pp1nbpp1/3pqn1p/2pN4/1PP1PP2/P3B2P/2PNQ3/2KR3R b - - 1 17,https://www.chess.com/game/live/146723267528
+2025-12-14,rapid,Queens Pawn Opening Chigorin Variation,9,black,opening,False,20.6,Nb6,dxe4,r1b1k1nr/pp1nbpp1/2p1p1qp/3p4/3PP3/2N2NP1/PPP1BP1P/R1BQK2R b KQkq - 0 9,https://www.chess.com/game/live/146711018852
+2025-12-14,rapid,Queens Pawn Opening Chigorin Variation,15,black,middlegame,False,25.1,Nd7,Bxc3,r1b1k1nr/pp3pp1/1np1p1qp/3p4/1b1PP1N1/2NB2P1/PPPB1P1P/R2QK2R b KQkq - 12 15,https://www.chess.com/game/live/146711018852
+2025-12-14,rapid,Kings Pawn Opening,8,white,opening,False,22.1,Bg5,Qxf6,r1bq1rk1/ppppnp1p/5np1/2b1p3/2B1P3/2PP1Q1P/PP3PP1/RNB1K1NR w KQ - 1 8,https://www.chess.com/game/live/146710318052
+2025-12-14,rapid,Kings Pawn Opening,15,white,middlegame,False,23.3,a3,Qf6,r4rk1/p2qnpnp/2ppb1p1/1pb1p1B1/4P3/2PP1Q1P/PPB1NPP1/RN2K2R w KQ - 2 15,https://www.chess.com/game/live/146710318052
+2025-12-14,rapid,Kings Pawn Opening,17,white,middlegame,False,21.6,O-O,Qf6,r4rk1/3qnpnp/2ppb1p1/1pb1p1B1/p3P3/P1PP1Q1P/1PBNNPP1/R3K2R w KQ - 0 17,https://www.chess.com/game/live/146710318052
+2025-12-14,rapid,Kings Pawn Opening,26,white,middlegame,False,26.3,c4,d4,r5k1/3qnr1p/5p1B/1pbpp1p1/8/PBPP1Q1P/5PP1/R4RK1 w - - 0 26,https://www.chess.com/game/live/146710318052
+2025-12-14,rapid,Kings Pawn Opening,27,white,middlegame,True,31.0,cxd5,cxb5,r5k1/3q1r1p/5p1B/1pbppnp1/2P5/PB1P1Q1P/5PP1/R4RK1 w - - 1 27,https://www.chess.com/game/live/146710318052
+2025-12-14,rapid,Center Game Accepted,32,black,middlegame,True,49.7,Kxd6,Kc8,4r1r1/1q1k1Qp1/p1pB1p1p/3p4/1Pn5/2P4P/5PP1/R4RK1 b - - 1 32,https://www.chess.com/game/live/146709762896
+2025-12-14,rapid,Queens Pawn Opening Horwitz Defense,7,black,opening,False,28.4,Be7,g5,r1b1kbnr/1pp2pp1/p1nppq1p/8/3P1B2/2PBPN2/PP1N1PPP/R2QK2R b KQkq - 1 7,https://www.chess.com/game/live/146692859900
+2025-12-14,rapid,Queens Pawn Opening Horwitz Defense,20,black,middlegame,True,29.0,O-O,Bb4,r3k2r/4bpp1/p6p/Rp1n4/3Pp1P1/4P2P/1P1N1P1B/5RK1 b kq - 1 20,https://www.chess.com/game/live/146692859900
+2025-12-14,rapid,Queens Pawn Opening Horwitz Defense,21,black,middlegame,False,33.5,Nc7,Bb4,r4rk1/4bpp1/p6p/Rp1n4/3Pp1P1/4P2P/1P1N1P1B/R5K1 b - - 3 21,https://www.chess.com/game/live/146692859900
+2025-12-14,rapid,Philidor Defense,11,black,opening,False,36.0,Nb4,Nf6,1r2kbnr/pp1b1pp1/2np3p/3Bp3/4P3/5N2/PPPB1PPP/RN3RK1 b k - 5 11,https://www.chess.com/game/live/146691774714
+2025-12-14,rapid,Philidor Defense,48,black,endgame,True,20.3,Ra1,f5+,8/6p1/5p1p/3k3P/1B4K1/4R1P1/8/5r2 b - - 0 48,https://www.chess.com/game/live/146691774714
+2025-12-14,rapid,Philidor Defense,56,black,endgame,True,27.2,Rf3+,Kh7,6k1/6p1/5p1p/5K1P/2R3P1/2B1r3/8/8 b - - 0 56,https://www.chess.com/game/live/146691774714
+2025-12-14,rapid,Philidor Defense,65,black,endgame,False,34.0,Rxg4,Ra2,2R5/5Kpk/5p1p/7P/6P1/2B5/6r1/8 b - - 18 65,https://www.chess.com/game/live/146691774714
+2025-12-14,rapid,Kings Pawn Opening,25,white,middlegame,False,41.1,Nf5,Kh2,rn1q2rk/1p5p/2pp1nb1/p3p1Q1/P1P1P3/1PNP2NP/5P2/R2B1RK1 w - - 5 25,https://www.chess.com/game/live/146691395588
+2025-12-14,rapid,Center Game Accepted,8,black,opening,False,28.7,h6,Bc5,rnb1kb1r/1ppp1ppp/p7/8/2B5/5N2/PPPB1PPP/R3K2R b KQkq - 1 8,https://www.chess.com/game/live/146691044202
+2025-12-14,rapid,Center Game Accepted,27,black,middlegame,True,67.1,Bf5,Nf5+,5rk1/2p1R1p1/p2p3n/1p6/5P1K/2P4b/PP5P/6R1 b - - 11 27,https://www.chess.com/game/live/146691044202
+2025-12-14,rapid,Center Game Accepted,37,black,endgame,False,27.0,Nd3,Ne6,7k/8/3R4/1p6/2b2n1K/2P5/1P5P/8 b - - 0 37,https://www.chess.com/game/live/146691044202
+2025-12-14,rapid,Center Game Accepted,39,black,endgame,True,30.2,Bxb3,Bf7+,8/6k1/3R4/1p5K/2b5/1PPn4/7P/8 b - - 0 39,https://www.chess.com/game/live/146691044202
+2025-12-14,rapid,Center Game,12,black,opening,False,21.6,b5,f5,1k1r2nr/1ppnbpp1/p2p2qp/3Pp3/N1Q1P3/4BNP1/PPP2P1P/R3K2R b KQ - 4 12,https://www.chess.com/game/live/146690287240
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,27,black,middlegame,True,21.6,Re7,Rxe4,r5k1/3b1pp1/Pb1p1q1p/2pPr3/1p2PP2/4B3/1Q2B1PP/R4RK1 b - - 0 27,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,48,black,endgame,False,55.1,Bb3,Bd1+,8/b4pk1/P2p1p2/2pP1P1K/bp2P2P/3B3P/8/6B1 b - - 0 48,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,49,black,endgame,False,33.0,Bb6,Bd1#,8/b4pk1/P2p1p2/2pP1P1K/1p2P2P/1b5P/8/1B4B1 b - - 2 49,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,51,black,endgame,True,30.7,c3,Bd1#,8/5pk1/Pb1B1p2/3P1P1K/1pp1P2P/1b5P/8/1B6 b - - 0 51,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,52,black,endgame,True,30.8,c2,Bd1#,8/5pk1/Pb3p2/3P1P1K/1B2P2P/1bp4P/8/1B6 b - - 0 52,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,54,black,endgame,True,31.1,Bxe4,Bd1#,8/5pk1/Pb1P1p2/5P1K/1B2P2P/7P/2b5/8 b - - 0 54,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,55,black,endgame,True,45.1,Bxf5,Bf3#,8/3P1pk1/Pb3p2/5P1K/1B2b2P/7P/8/8 b - - 0 55,https://www.chess.com/game/live/146651390268
+2025-12-13,rapid,Kings Pawn Opening Kings Knight Variation,56,black,endgame,False,37.5,Bxa7,Be4,8/P2P1pk1/1b3p2/5b1K/1B5P/7P/8/8 b - - 0 56,https://www.chess.com/game/live/146651390268
+2025-12-12,rapid,French Defense Normal Variation,11,black,opening,False,23.8,d5,dxe5,2kr1bnr/ppp2pp1/3pp1qp/4P3/3P3P/P1N2Q2/1PP2PP1/R1B1K1R1 b Q - 2 11,https://www.chess.com/game/live/146610188250
+2025-12-12,rapid,French Defense Normal Variation,31,black,middlegame,False,26.2,Qxh5,Be7,5b1r/kp4p1/p6p/3QP2P/7q/P4P2/1PP3P1/2K3R1 b - - 0 31,https://www.chess.com/game/live/146610188250
+2025-12-12,rapid,French Defense Normal Variation,62,black,endgame,False,37.4,Kd4,Kb4,8/8/8/1pk4R/p1r5/8/1K6/8 b - - 7 62,https://www.chess.com/game/live/146610188250
+2025-12-12,rapid,Kings Pawn Opening,12,white,opening,False,31.7,Ne2,Bh3,r2qk1r1/ppp2p1p/2nb1n2/5b2/3Pp3/2P1Q1P1/PP3P1P/RNB1KBNR w KQq - 1 12,https://www.chess.com/game/live/146610019216
+2025-12-12,rapid,Kings Pawn Opening,17,white,middlegame,False,24.4,Nd2,Be3,r3k1r1/ppp2p1p/2n5/3q1b2/3PpQnP/2P3P1/PP3P2/RNB1KB1R w KQq - 1 17,https://www.chess.com/game/live/146610019216
+2025-12-11,rapid,Queens Pawn Opening Horwitz Defense,21,black,middlegame,True,37.2,Nh4,Nxd4,r1b2rk1/3n1pp1/1pp1p2p/p2pPn2/P2P1PP1/1P1P4/N2B2BP/2R2RK1 b - - 0 21,https://www.chess.com/game/live/146595459458
+2025-12-11,rapid,Queens Pawn Opening Horwitz Defense,34,black,middlegame,False,56.3,Rb6,b4,1r3rk1/6p1/2N4p/pp2P3/b5P1/2RP4/6KP/5R2 b - - 1 34,https://www.chess.com/game/live/146595459458
+2025-12-11,rapid,Queens Pawn Opening Horwitz Defense,44,black,middlegame,False,34.9,h5,Be8,8/2R1P1p1/6kp/8/br6/1p1P1K2/1N5P/8 b - - 0 44,https://www.chess.com/game/live/146595459458
+2025-12-11,rapid,Kings Pawn Opening Kings Knight Variation,17,black,middlegame,False,70.5,Nf6,Kd8,rn2k1nr/pp1b2p1/2p1p2p/3p4/3q1P2/2NB2P1/PPP3KP/R2QR3 b kq - 1 17,https://www.chess.com/game/live/146569294654
+2025-12-10,rapid,Scandinavian Defense,12,white,opening,False,44.0,Ne5,h3,r3kb1r/pppq2pp/4pn2/8/6b1/2P2N2/PP2QPPP/RNB2RK1 w kq - 0 12,https://www.chess.com/game/live/146528424390
+2025-12-10,rapid,Center Game,8,black,opening,False,37.5,Bh3,Nf6,rnb1k1nr/pp2bpp1/2pp2qp/3Pp3/4P3/1PNQ2P1/P1P1BP1P/R1B1K1NR b KQkq - 0 8,https://www.chess.com/game/live/146527665540
+2025-12-10,rapid,Center Game,11,black,opening,True,37.1,Bxh1,Nxa6,rn2k1nr/p3bpp1/Q1pp2qp/4p3/4P3/1PN3P1/P1P1BPbP/R1B1K1NR b KQkq - 1 11,https://www.chess.com/game/live/146527665540
+2025-12-10,rapid,Center Game,12,black,opening,False,21.6,Nd7,Nf6,rn2k1nr/pQ2bpp1/2pp2qp/4p3/4P3/1PN3P1/P1P1BP1P/R1B1K1Nb b Qkq - 1 12,https://www.chess.com/game/live/146527665540
+2025-12-10,rapid,Center Game,18,black,middlegame,False,20.3,Nb6,Bb6,3bk2r/p2nnpp1/2bp3p/4p3/1Q6/BPN3PP/P1q1BP2/R3K1N1 b Qk - 1 18,https://www.chess.com/game/live/146527665540
+2025-12-10,rapid,Center Game,23,black,middlegame,False,25.1,e4,Bb7,3b1rk1/p3npp1/1nbB3p/4p3/6B1/1P4PP/P3NP2/2R1K1N1 b - - 2 23,https://www.chess.com/game/live/146527665540
+2025-12-09,rapid,Kings Pawn Opening,15,white,middlegame,False,26.7,dxc7,Qf7+,r4Q2/1ppk3p/p2P2p1/3n4/6b1/5N2/PPqP1PPP/RNB2RK1 w - - 1 15,https://www.chess.com/game/live/146512497652
+2025-12-09,rapid,Kings Pawn Opening,21,white,middlegame,False,35.2,b4,e4,3r4/2k5/p5p1/1p5p/8/2N1P3/PPq2PPP/R1B2RK1 w - - 0 21,https://www.chess.com/game/live/146512497652
+2025-12-09,rapid,Kings Pawn Opening,22,white,middlegame,False,27.9,a3,Nxb5+,3r4/2k5/6p1/pp5p/1P6/2N1P3/P1q2PPP/R1B2RK1 w - - 0 22,https://www.chess.com/game/live/146512497652
+2025-12-09,rapid,Kings Pawn Opening,28,white,middlegame,False,43.6,h3,Rcc1,3r4/8/1k4p1/1p5p/q7/P3P3/1BR2PPP/5RK1 w - - 4 28,https://www.chess.com/game/live/146512497652
+2025-12-09,rapid,Kings Pawn Opening Kings Knight Variation,33,black,endgame,False,33.9,c5,Ke6,8/5kp1/n1p2p2/P3p1p1/4P3/1PK2P2/7P/8 b - - 2 33,https://www.chess.com/game/live/146511802200
+2025-12-09,rapid,Kings Pawn Opening Kings Knight Variation,45,black,endgame,True,47.5,cxb4,h3,K7/P1k5/8/2p2p2/1P3p1p/8/8/8 b - - 0 45,https://www.chess.com/game/live/146511802200
+2025-12-09,rapid,Kings Pawn Opening Kings Knight Variation,61,black,endgame,False,31.3,Nb5+,Nb3,8/2K5/1P6/8/3n4/8/6k1/8 b - - 0 61,https://www.chess.com/game/live/146502446334
+2025-12-08,rapid,Kings Pawn Opening,25,white,middlegame,True,52.0,h4,Nf6+,4r1k1/pp3ppp/1bp5/8/4Np2/2P2P1P/PP3P1K/6R1 w - - 1 25,https://www.chess.com/game/live/146470124744
+2025-12-08,rapid,Kings Pawn Opening,26,white,middlegame,True,39.2,h5,Nf6+,4r1k1/pp3p1p/1bp3p1/8/4Np1P/2P2P2/PP3P1K/6R1 w - - 0 26,https://www.chess.com/game/live/146470124744
+2025-12-08,rapid,Kings Pawn Opening,49,white,endgame,True,34.9,a8=Q,Rb2,4r1k1/P6p/8/5pp1/5p2/8/R4K2/8 w - - 3 49,https://www.chess.com/game/live/146470124744
+2025-12-08,rapid,Kings Pawn Opening,54,white,endgame,False,42.7,Ra5,Rd6,8/8/R6p/5ppk/5p2/5K2/8/8 w - - 2 54,https://www.chess.com/game/live/146470124744
+2025-12-08,rapid,Kings Pawn Opening,8,white,opening,False,28.8,Na4,a4,rnbqkb1r/1p5p/2pp1ppn/p3p3/2B1P3/2NP1Q1P/PPP2PP1/R1B1K1NR w KQkq - 0 8,https://www.chess.com/game/live/146469682964
+2025-12-08,rapid,Kings Pawn Opening,19,white,middlegame,True,44.6,f4,Qe6+,1n2kbr1/7p/3p1Qpn/3Pp3/qp6/3P3P/1PP1NPP1/2B2RK1 w - - 1 19,https://www.chess.com/game/live/146469682964
+2025-12-08,rapid,Kings Pawn Opening,20,white,middlegame,True,31.0,fxe5,Qe6+,1n2kbr1/7p/3p1Qpn/3Pp3/1p3P2/3P3P/1Pq1N1P1/2B2RK1 w - - 0 20,https://www.chess.com/game/live/146469682964
+2025-12-08,rapid,Kings Pawn Opening Kings Knight Variation,26,black,middlegame,False,20.7,Rd2,c2,1Rbr2k1/2r2pp1/p6p/8/P3B3/2p5/5PPP/2R3K1 b - - 5 26,https://www.chess.com/game/live/146469439876
